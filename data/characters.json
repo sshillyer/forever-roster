@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-11-28T15:38:57.221Z",
+  "updated_at": "2026-11-28T23:44:33.197Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -324,7 +324,7 @@
       "name": "Kaelor Highwind",
       "slug": "kaelor-highwind",
       "ok": true,
-      "level": 43,
+      "level": 44,
       "race": "Windshaper Skyborne",
       "class": "Hunter",
       "faction": "Horde",
@@ -333,7 +333,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1795857603000,
+      "last_login": 1795899881000,
       "spec": {
         "active": "Beast Mastery",
         "trees": [
@@ -343,7 +343,7 @@
           },
           {
             "name": "Marksmanship",
-            "points": 5
+            "points": 6
           }
         ]
       },
@@ -506,7 +506,7 @@
       "name": "Vaelor Highwind",
       "slug": "vaelor-highwind",
       "ok": true,
-      "level": 43,
+      "level": 44,
       "race": "Windshaper Skyborne",
       "class": "Druid",
       "faction": "Horde",
@@ -515,13 +515,13 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1795857607000,
+      "last_login": 1795908991000,
       "spec": {
         "active": "Feral Combat",
         "trees": [
           {
             "name": "Balance",
-            "points": 4
+            "points": 5
           },
           {
             "name": "Feral Combat",
@@ -533,14 +533,14 @@
         {
           "name": "Mining",
           "kind": "primary",
-          "skill": 163,
+          "skill": 167,
           "max": 225,
           "tier": "Mining"
         },
         {
           "name": "Herbalism",
           "kind": "primary",
-          "skill": 160,
+          "skill": 163,
           "max": 225,
           "tier": "Herbalism"
         },
@@ -562,14 +562,14 @@
       "equipment": [
         {
           "slot": "Head",
-          "id": 276105,
-          "name": "Scoutmaster's Eyepatch",
-          "quality": "UNCOMMON"
+          "id": 275002,
+          "name": "War Handler's Gaze",
+          "quality": "RARE"
         },
         {
           "slot": "Neck",
-          "id": 15690,
-          "name": "Kodobone Necklace",
+          "id": 12030,
+          "name": "Jet Chain of the Bandit",
           "quality": "UNCOMMON"
         },
         {
@@ -598,8 +598,8 @@
         },
         {
           "slot": "Legs",
-          "id": 274602,
-          "name": "Brinebelly Leggings",
+          "id": 287009,
+          "name": "Twilight Enforcer's Legs",
           "quality": "RARE"
         },
         {
@@ -652,8 +652,8 @@
         },
         {
           "slot": "Main Hand",
-          "id": 279844,
-          "name": "Striking Staff",
+          "id": 279480,
+          "name": "Bigger Rock on Bigger Stick",
           "quality": "RARE"
         }
       ],
@@ -906,7 +906,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1795860075000,
+      "last_login": 1795900197000,
       "spec": {
         "active": "Retribution",
         "trees": [
@@ -1164,7 +1164,7 @@
       "guild": null,
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1795862006000,
+      "last_login": 1795901692000,
       "spec": {
         "active": "Protection",
         "trees": [
@@ -1199,7 +1199,7 @@
         {
           "name": "First Aid",
           "kind": "secondary",
-          "skill": 22,
+          "skill": 69,
           "max": 75,
           "tier": "First Aid"
         }
