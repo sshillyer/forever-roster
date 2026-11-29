@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-11-28T23:44:33.197Z",
+  "updated_at": "2026-11-29T07:38:10.698Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -333,7 +333,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1795899881000,
+      "last_login": 1795922708000,
       "spec": {
         "active": "Beast Mastery",
         "trees": [
@@ -343,7 +343,7 @@
           },
           {
             "name": "Marksmanship",
-            "points": 6
+            "points": 7
           }
         ]
       },
@@ -387,21 +387,21 @@
       "equipment": [
         {
           "slot": "Head",
-          "id": 4078,
-          "name": "Chief Brigadier Coif",
-          "quality": "UNCOMMON"
+          "id": 287011,
+          "name": "Guise of Battle",
+          "quality": "RARE"
         },
         {
           "slot": "Neck",
-          "id": 12040,
-          "name": "Forest Pendant of the Beast",
+          "id": 279859,
+          "name": "Indoctrinated Choker",
           "quality": "UNCOMMON"
         },
         {
           "slot": "Shoulders",
-          "id": 15127,
-          "name": "Robust Shoulders of the Bandit",
-          "quality": "UNCOMMON"
+          "id": 274996,
+          "name": "Resistance Breaker Spaulder",
+          "quality": "RARE"
         },
         {
           "slot": "Shirt",
@@ -515,13 +515,13 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1795908991000,
+      "last_login": 1795927044000,
       "spec": {
         "active": "Feral Combat",
         "trees": [
           {
             "name": "Balance",
-            "points": 5
+            "points": 6
           },
           {
             "name": "Feral Combat",
@@ -533,14 +533,14 @@
         {
           "name": "Mining",
           "kind": "primary",
-          "skill": 167,
+          "skill": 169,
           "max": 225,
           "tier": "Mining"
         },
         {
           "name": "Herbalism",
           "kind": "primary",
-          "skill": 163,
+          "skill": 169,
           "max": 225,
           "tier": "Herbalism"
         },
