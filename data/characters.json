@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-11-29T07:38:10.698Z",
+  "updated_at": "2026-11-29T17:56:23.004Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -324,7 +324,7 @@
       "name": "Kaelor Highwind",
       "slug": "kaelor-highwind",
       "ok": true,
-      "level": 44,
+      "level": 45,
       "race": "Windshaper Skyborne",
       "class": "Hunter",
       "faction": "Horde",
@@ -333,7 +333,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1795922708000,
+      "last_login": 1795943543000,
       "spec": {
         "active": "Beast Mastery",
         "trees": [
@@ -343,7 +343,7 @@
           },
           {
             "name": "Marksmanship",
-            "points": 7
+            "points": 9
           }
         ]
       },
@@ -358,7 +358,7 @@
         {
           "name": "Skinning",
           "kind": "primary",
-          "skill": 273,
+          "skill": 274,
           "max": 300,
           "tier": "Skinning"
         },
@@ -459,9 +459,9 @@
         },
         {
           "slot": "Trinket 1",
-          "id": 276895,
-          "name": "Transformative Cocoon",
-          "quality": "UNCOMMON"
+          "id": 275009,
+          "name": "Emblem of Slamming",
+          "quality": "RARE"
         },
         {
           "slot": "Trinket 2",
@@ -477,14 +477,8 @@
         },
         {
           "slot": "Main Hand",
-          "id": 6802,
-          "name": "Sword of Omen",
-          "quality": "RARE"
-        },
-        {
-          "slot": "Off Hand",
-          "id": 16886,
-          "name": "Outlaw Sabre",
+          "id": 275001,
+          "name": "Bloodied Gutslicer",
           "quality": "RARE"
         },
         {
@@ -515,13 +509,13 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1795927044000,
+      "last_login": 1795943546000,
       "spec": {
         "active": "Feral Combat",
         "trees": [
           {
             "name": "Balance",
-            "points": 6
+            "points": 7
           },
           {
             "name": "Feral Combat",
