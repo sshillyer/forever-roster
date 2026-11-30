@@ -1,12 +1,12 @@
 {
   "region": "us",
-  "updated_at": "2026-11-29T17:56:23.004Z",
+  "updated_at": "2026-11-30T00:24:38.413Z",
   "characters": [
     {
       "name": "Rotten Hell",
       "slug": "rotten-hell",
       "ok": true,
-      "level": 33,
+      "level": 35,
       "race": "Undead",
       "class": "Warlock",
       "faction": "Horde",
@@ -15,13 +15,13 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1795857960000,
+      "last_login": 1795996846000,
       "spec": {
         "active": "Affliction",
         "trees": [
           {
             "name": "Affliction",
-            "points": 24
+            "points": 30
           }
         ]
       },
@@ -29,7 +29,7 @@
         {
           "name": "Tailoring",
           "kind": "primary",
-          "skill": 150,
+          "skill": 195,
           "max": 225,
           "tier": "Tailoring"
         },
@@ -83,9 +83,9 @@
         },
         {
           "slot": "Chest",
-          "id": 271206,
-          "name": "Leftover Abomination Skin",
-          "quality": "RARE"
+          "id": 7058,
+          "name": "Crimson Silk Vest",
+          "quality": "UNCOMMON"
         },
         {
           "slot": "Waist",
@@ -95,8 +95,8 @@
         },
         {
           "slot": "Legs",
-          "id": 270011,
-          "name": "Embroidered Leggings",
+          "id": 7062,
+          "name": "Crimson Silk Pantaloons",
           "quality": "UNCOMMON"
         },
         {
@@ -149,8 +149,8 @@
         },
         {
           "slot": "Ranged",
-          "id": 5250,
-          "name": "Charred Wand",
+          "id": 5214,
+          "name": "Wand of Eventide",
           "quality": "UNCOMMON"
         }
       ],
@@ -160,7 +160,7 @@
       "name": "Bone Mender",
       "slug": "bone-mender",
       "ok": true,
-      "level": 33,
+      "level": 35,
       "race": "Undead",
       "class": "Priest",
       "faction": "Horde",
@@ -169,7 +169,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1795857962000,
+      "last_login": 1795996843000,
       "spec": {
         "active": "Shadow Magic",
         "trees": [
@@ -179,7 +179,7 @@
           },
           {
             "name": "Shadow Magic",
-            "points": 22
+            "points": 28
           }
         ]
       },
@@ -194,14 +194,14 @@
         {
           "name": "Herbalism",
           "kind": "primary",
-          "skill": 169,
+          "skill": 174,
           "max": 225,
           "tier": "Herbalism"
         },
         {
           "name": "Cooking",
           "kind": "secondary",
-          "skill": 1,
+          "skill": 5,
           "max": 75,
           "tier": "Cooking"
         },
@@ -223,9 +223,9 @@
       "equipment": [
         {
           "slot": "Head",
-          "id": 3732,
-          "name": "Hooded Cowl",
-          "quality": "COMMON"
+          "id": 9849,
+          "name": "Conjurer's Hood of the Prophet",
+          "quality": "UNCOMMON"
         },
         {
           "slot": "Neck",
@@ -259,8 +259,8 @@
         },
         {
           "slot": "Legs",
-          "id": 270011,
-          "name": "Embroidered Leggings",
+          "id": 7062,
+          "name": "Crimson Silk Pantaloons",
           "quality": "UNCOMMON"
         },
         {
@@ -277,14 +277,14 @@
         },
         {
           "slot": "Hands",
-          "id": 270030,
-          "name": "Tattered Mittens",
-          "quality": "UNCOMMON"
+          "id": 273034,
+          "name": "Ephemeral Grips",
+          "quality": "RARE"
         },
         {
           "slot": "Ring 1",
-          "id": 3739,
-          "name": "Skull Ring",
+          "id": 279845,
+          "name": "Solid Gold Band",
           "quality": "UNCOMMON"
         },
         {
