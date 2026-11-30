@@ -1,12 +1,12 @@
 {
   "region": "us",
-  "updated_at": "2026-11-30T00:24:38.413Z",
+  "updated_at": "2026-11-30T13:54:11.838Z",
   "characters": [
     {
       "name": "Rotten Hell",
       "slug": "rotten-hell",
       "ok": true,
-      "level": 35,
+      "level": 36,
       "race": "Undead",
       "class": "Warlock",
       "faction": "Horde",
@@ -15,13 +15,13 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1795996846000,
+      "last_login": 1796010706000,
       "spec": {
-        "active": "Affliction",
+        "active": "Demonology",
         "trees": [
           {
-            "name": "Affliction",
-            "points": 30
+            "name": "Demonology",
+            "points": 31
           }
         ]
       },
@@ -36,7 +36,7 @@
         {
           "name": "Enchanting",
           "kind": "primary",
-          "skill": 150,
+          "skill": 165,
           "max": 225,
           "tier": "Enchanting"
         },
@@ -169,7 +169,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1795996843000,
+      "last_login": 1796010708000,
       "spec": {
         "active": "Shadow Magic",
         "trees": [
@@ -194,7 +194,7 @@
         {
           "name": "Herbalism",
           "kind": "primary",
-          "skill": 174,
+          "skill": 175,
           "max": 225,
           "tier": "Herbalism"
         },
@@ -300,6 +300,12 @@
           "quality": "UNCOMMON"
         },
         {
+          "slot": "Trinket 2",
+          "id": 280766,
+          "name": "Satchel of Potions",
+          "quality": "UNCOMMON"
+        },
+        {
           "slot": "Back",
           "id": 15468,
           "name": "Windsong Drape",
@@ -333,7 +339,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1795943543000,
+      "last_login": 1796016626000,
       "spec": {
         "active": "Beast Mastery",
         "trees": [
@@ -509,7 +515,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1795943546000,
+      "last_login": 1796016694000,
       "spec": {
         "active": "Feral Combat",
         "trees": [
@@ -1149,7 +1155,7 @@
       "name": "Kruul Ironhide",
       "slug": "kruul-ironhide",
       "ok": true,
-      "level": 12,
+      "level": 15,
       "race": "Tauren",
       "class": "Warrior",
       "faction": "Horde",
@@ -1158,13 +1164,13 @@
       "guild": null,
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1795901692000,
+      "last_login": 1796030508000,
       "spec": {
         "active": "Protection",
         "trees": [
           {
             "name": "Protection",
-            "points": 8
+            "points": 11
           }
         ]
       },
@@ -1172,7 +1178,7 @@
         {
           "name": "Mining",
           "kind": "primary",
-          "skill": 60,
+          "skill": 63,
           "max": 75,
           "tier": "Mining"
         },
@@ -1193,8 +1199,8 @@
         {
           "name": "First Aid",
           "kind": "secondary",
-          "skill": 69,
-          "max": 75,
+          "skill": 80,
+          "max": 150,
           "tier": "First Aid"
         }
       ],
@@ -1207,20 +1213,20 @@
         },
         {
           "slot": "Shirt",
-          "id": 6125,
-          "name": "Brawler's Harness",
+          "id": 5107,
+          "name": "Deckhand's Shirt",
           "quality": "COMMON"
         },
         {
           "slot": "Chest",
-          "id": 10421,
-          "name": "Rough Copper Vest",
+          "id": 15487,
+          "name": "War Torn Tunic of Strength",
           "quality": "UNCOMMON"
         },
         {
           "slot": "Waist",
-          "id": 6548,
-          "name": "Soldier's Girdle of the Tiger",
+          "id": 2857,
+          "name": "Runed Copper Belt",
           "quality": "UNCOMMON"
         },
         {
@@ -1231,9 +1237,9 @@
         },
         {
           "slot": "Feet",
-          "id": 4972,
-          "name": "Cliff Runner Boots",
-          "quality": "COMMON"
+          "id": 6350,
+          "name": "Rough Bronze Boots",
+          "quality": "UNCOMMON"
         },
         {
           "slot": "Wrist",
@@ -1243,8 +1249,8 @@
         },
         {
           "slot": "Hands",
-          "id": 3472,
-          "name": "Runed Copper Gauntlets",
+          "id": 15491,
+          "name": "Bloodspattered Gloves of Power",
           "quality": "UNCOMMON"
         },
         {
@@ -1255,14 +1261,20 @@
         },
         {
           "slot": "Main Hand",
-          "id": 2847,
-          "name": "Copper Shortsword",
+          "id": 7326,
+          "name": "Thun'grim's Axe",
           "quality": "UNCOMMON"
         },
         {
           "slot": "Off Hand",
           "id": 3651,
           "name": "Veteran Shield",
+          "quality": "UNCOMMON"
+        },
+        {
+          "slot": "Ranged",
+          "id": 8180,
+          "name": "Hunting Bow",
           "quality": "UNCOMMON"
         }
       ],
@@ -1272,7 +1284,7 @@
       "name": "Kynd Stormhide",
       "slug": "kynd-stormhide",
       "ok": true,
-      "level": 12,
+      "level": 15,
       "race": "Tauren",
       "class": "Shaman",
       "faction": "Horde",
@@ -1281,13 +1293,13 @@
       "guild": null,
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1795862009000,
+      "last_login": 1796030473000,
       "spec": {
         "active": "Enhancement",
         "trees": [
           {
             "name": "Enhancement",
-            "points": 8
+            "points": 11
           }
         ]
       },
@@ -1322,9 +1334,9 @@
         },
         {
           "slot": "Waist",
-          "id": 281266,
-          "name": "Furred Belt",
-          "quality": "COMMON"
+          "id": 5275,
+          "name": "Binding Girdle",
+          "quality": "UNCOMMON"
         },
         {
           "slot": "Legs",
@@ -1346,9 +1358,9 @@
         },
         {
           "slot": "Hands",
-          "id": 1422,
-          "name": "Worn Leather Gloves",
-          "quality": "POOR"
+          "id": 15300,
+          "name": "Grizzly Gloves",
+          "quality": "COMMON"
         },
         {
           "slot": "Back",
@@ -1360,6 +1372,12 @@
           "slot": "Main Hand",
           "id": 6214,
           "name": "Heavy Copper Maul",
+          "quality": "UNCOMMON"
+        },
+        {
+          "slot": "Ranged",
+          "id": 263412,
+          "name": "Totem of Charged Flames",
           "quality": "UNCOMMON"
         }
       ],
