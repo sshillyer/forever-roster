@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-11-30T13:54:11.838Z",
+  "updated_at": "2026-12-01T05:51:52.331Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -330,7 +330,7 @@
       "name": "Kaelor Highwind",
       "slug": "kaelor-highwind",
       "ok": true,
-      "level": 45,
+      "level": 46,
       "race": "Windshaper Skyborne",
       "class": "Hunter",
       "faction": "Horde",
@@ -339,7 +339,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796016626000,
+      "last_login": 1796094756000,
       "spec": {
         "active": "Beast Mastery",
         "trees": [
@@ -349,7 +349,7 @@
           },
           {
             "name": "Marksmanship",
-            "points": 9
+            "points": 11
           }
         ]
       },
@@ -364,21 +364,21 @@
         {
           "name": "Skinning",
           "kind": "primary",
-          "skill": 274,
+          "skill": 277,
           "max": 300,
           "tier": "Skinning"
         },
         {
           "name": "Cooking",
           "kind": "secondary",
-          "skill": 158,
+          "skill": 225,
           "max": 225,
           "tier": "Cooking"
         },
         {
           "name": "Fishing",
           "kind": "secondary",
-          "skill": 142,
+          "skill": 225,
           "max": 225,
           "tier": "Fishing"
         },
@@ -506,7 +506,7 @@
       "name": "Vaelor Highwind",
       "slug": "vaelor-highwind",
       "ok": true,
-      "level": 44,
+      "level": 45,
       "race": "Windshaper Skyborne",
       "class": "Druid",
       "faction": "Horde",
@@ -515,13 +515,13 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796016694000,
+      "last_login": 1796094759000,
       "spec": {
         "active": "Feral Combat",
         "trees": [
           {
             "name": "Balance",
-            "points": 7
+            "points": 9
           },
           {
             "name": "Feral Combat",
@@ -540,7 +540,7 @@
         {
           "name": "Herbalism",
           "kind": "primary",
-          "skill": 169,
+          "skill": 171,
           "max": 225,
           "tier": "Herbalism"
         },
