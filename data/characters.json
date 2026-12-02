@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-01T05:51:52.331Z",
+  "updated_at": "2026-12-02T02:51:45.413Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -15,10 +15,14 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796010706000,
+      "last_login": 1796157882000,
       "spec": {
         "active": "Demonology",
         "trees": [
+          {
+            "name": "Affliction",
+            "points": 1
+          },
           {
             "name": "Demonology",
             "points": 31
@@ -133,6 +137,12 @@
           "slot": "Trinket 1",
           "id": 276895,
           "name": "Transformative Cocoon",
+          "quality": "UNCOMMON"
+        },
+        {
+          "slot": "Trinket 2",
+          "id": 280766,
+          "name": "Satchel of Potions",
           "quality": "UNCOMMON"
         },
         {
@@ -330,7 +340,7 @@
       "name": "Kaelor Highwind",
       "slug": "kaelor-highwind",
       "ok": true,
-      "level": 46,
+      "level": 47,
       "race": "Windshaper Skyborne",
       "class": "Hunter",
       "faction": "Horde",
@@ -339,7 +349,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796094756000,
+      "last_login": 1796119233000,
       "spec": {
         "active": "Beast Mastery",
         "trees": [
@@ -349,7 +359,7 @@
           },
           {
             "name": "Marksmanship",
-            "points": 11
+            "points": 12
           }
         ]
       },
@@ -364,7 +374,7 @@
         {
           "name": "Skinning",
           "kind": "primary",
-          "skill": 277,
+          "skill": 278,
           "max": 300,
           "tier": "Skinning"
         },
@@ -435,9 +445,9 @@
         },
         {
           "slot": "Feet",
-          "id": 251963,
-          "name": "Gravewalker Boots",
-          "quality": "UNCOMMON"
+          "id": 9398,
+          "name": "Worn Running Boots",
+          "quality": "RARE"
         },
         {
           "slot": "Wrist",
@@ -447,8 +457,8 @@
         },
         {
           "slot": "Hands",
-          "id": 4121,
-          "name": "Gemmed Gloves",
+          "id": 270075,
+          "name": "Fists of Impending Doom",
           "quality": "UNCOMMON"
         },
         {
@@ -489,14 +499,14 @@
         },
         {
           "slot": "Ranged",
-          "id": 274293,
-          "name": "Spellsever Crossbow",
+          "id": 9400,
+          "name": "Baelog's Shortbow",
           "quality": "RARE"
         },
         {
           "slot": "Ammo",
-          "id": 3030,
-          "name": "Razor Arrow",
+          "id": 11285,
+          "name": "Jagged Arrow",
           "quality": "COMMON"
         }
       ],
@@ -506,7 +516,7 @@
       "name": "Vaelor Highwind",
       "slug": "vaelor-highwind",
       "ok": true,
-      "level": 45,
+      "level": 46,
       "race": "Windshaper Skyborne",
       "class": "Druid",
       "faction": "Horde",
@@ -515,7 +525,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796094759000,
+      "last_login": 1796119235000,
       "spec": {
         "active": "Feral Combat",
         "trees": [
@@ -526,6 +536,10 @@
           {
             "name": "Feral Combat",
             "points": 32
+          },
+          {
+            "name": "Restoration",
+            "points": 1
           }
         ]
       },
@@ -646,8 +660,8 @@
         },
         {
           "slot": "Back",
-          "id": 16658,
-          "name": "Wildhunter Cloak",
+          "id": 4114,
+          "name": "Darktide Cape",
           "quality": "UNCOMMON"
         },
         {
@@ -897,7 +911,7 @@
       "name": "Dread Reckoning",
       "slug": "dread-reckoning",
       "ok": true,
-      "level": 14,
+      "level": 16,
       "race": "Undead",
       "class": "Paladin",
       "faction": "Horde",
@@ -906,13 +920,13 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1795900197000,
+      "last_login": 1796178911000,
       "spec": {
         "active": "Retribution",
         "trees": [
           {
             "name": "Retribution",
-            "points": 8
+            "points": 12
           }
         ]
       },
@@ -979,9 +993,9 @@
         },
         {
           "slot": "Wrist",
-          "id": 2854,
-          "name": "Runed Copper Bracers",
-          "quality": "UNCOMMON"
+          "id": 14147,
+          "name": "Cavedweller Bracers",
+          "quality": "RARE"
         },
         {
           "slot": "Hands",
@@ -991,14 +1005,20 @@
         },
         {
           "slot": "Back",
-          "id": 1733,
-          "name": "Worn Cloak",
-          "quality": "POOR"
+          "id": 273005,
+          "name": "Satyrskin Cloak",
+          "quality": "RARE"
         },
         {
           "slot": "Main Hand",
-          "id": 3487,
-          "name": "Heavy Copper Broadsword",
+          "id": 14145,
+          "name": "Cursed Felblade",
+          "quality": "RARE"
+        },
+        {
+          "slot": "Off Hand",
+          "id": 15298,
+          "name": "Grizzly Buckler of the Gorilla",
           "quality": "UNCOMMON"
         }
       ],
@@ -1008,7 +1028,7 @@
       "name": "Burnin Hell",
       "slug": "burnin-hell",
       "ok": true,
-      "level": 13,
+      "level": 14,
       "race": "Undead",
       "class": "Mage",
       "faction": "Horde",
@@ -1017,13 +1037,17 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1795860048000,
+      "last_login": 1796176340000,
       "spec": {
         "active": "Arcane",
         "trees": [
           {
             "name": "Arcane",
             "points": 7
+          },
+          {
+            "name": "Frost",
+            "points": 3
           }
         ]
       },
@@ -1164,7 +1188,7 @@
       "guild": null,
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796030508000,
+      "last_login": 1796162958000,
       "spec": {
         "active": "Protection",
         "trees": [
@@ -1293,7 +1317,7 @@
       "guild": null,
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796030473000,
+      "last_login": 1796162960000,
       "spec": {
         "active": "Enhancement",
         "trees": [
