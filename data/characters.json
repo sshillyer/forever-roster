@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-02T02:51:45.413Z",
+  "updated_at": "2026-12-03T02:32:32.288Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -340,7 +340,7 @@
       "name": "Kaelor Highwind",
       "slug": "kaelor-highwind",
       "ok": true,
-      "level": 47,
+      "level": 48,
       "race": "Windshaper Skyborne",
       "class": "Hunter",
       "faction": "Horde",
@@ -349,7 +349,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796119233000,
+      "last_login": 1796263525000,
       "spec": {
         "active": "Beast Mastery",
         "trees": [
@@ -359,7 +359,7 @@
           },
           {
             "name": "Marksmanship",
-            "points": 12
+            "points": 13
           }
         ]
       },
@@ -374,7 +374,7 @@
         {
           "name": "Skinning",
           "kind": "primary",
-          "skill": 278,
+          "skill": 290,
           "max": 300,
           "tier": "Skinning"
         },
@@ -427,8 +427,8 @@
         },
         {
           "slot": "Chest",
-          "id": 273038,
-          "name": "Garb of Fallen Felbark",
+          "id": 274639,
+          "name": "Sacrificial Chain Vest",
           "quality": "RARE"
         },
         {
@@ -463,9 +463,9 @@
         },
         {
           "slot": "Ring 1",
-          "id": 12008,
-          "name": "Savannah Ring of the Bandit",
-          "quality": "UNCOMMON"
+          "id": 9533,
+          "name": "Masons Fraternity Ring",
+          "quality": "RARE"
         },
         {
           "slot": "Ring 2",
@@ -510,13 +510,13 @@
           "quality": "COMMON"
         }
       ],
-      "avatar": "https://render.worldofwarcraft.com/forever-us/character/75/5350475-avatar.jpg"
+      "avatar": "https://render.worldofwarcraft.com/forever-us/character/6923/75/5350475-avatar.jpg"
     },
     {
       "name": "Vaelor Highwind",
       "slug": "vaelor-highwind",
       "ok": true,
-      "level": 46,
+      "level": 47,
       "race": "Windshaper Skyborne",
       "class": "Druid",
       "faction": "Horde",
@@ -525,7 +525,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796119235000,
+      "last_login": 1796263531000,
       "spec": {
         "active": "Feral Combat",
         "trees": [
@@ -539,7 +539,7 @@
           },
           {
             "name": "Restoration",
-            "points": 1
+            "points": 2
           }
         ]
       },
@@ -547,7 +547,7 @@
         {
           "name": "Mining",
           "kind": "primary",
-          "skill": 169,
+          "skill": 170,
           "max": 225,
           "tier": "Mining"
         },
@@ -588,9 +588,9 @@
         },
         {
           "slot": "Shoulders",
-          "id": 4197,
-          "name": "Berylline Pads",
-          "quality": "RARE"
+          "id": 7532,
+          "name": "Cabalist Spaulders of the Beast",
+          "quality": "UNCOMMON"
         },
         {
           "slot": "Shirt",
@@ -606,8 +606,8 @@
         },
         {
           "slot": "Waist",
-          "id": 15587,
-          "name": "Ringtail Girdle",
+          "id": 15161,
+          "name": "Imposing Belt of the Champion",
           "quality": "UNCOMMON"
         },
         {
@@ -630,8 +630,8 @@
         },
         {
           "slot": "Hands",
-          "id": 4107,
-          "name": "Tiger Hunter Gloves",
+          "id": 9632,
+          "name": "Jangdor's Handcrafted Gloves",
           "quality": "UNCOMMON"
         },
         {
@@ -660,8 +660,8 @@
         },
         {
           "slot": "Back",
-          "id": 4114,
-          "name": "Darktide Cape",
+          "id": 11858,
+          "name": "Battlehard Cape",
           "quality": "UNCOMMON"
         },
         {
@@ -671,7 +671,7 @@
           "quality": "RARE"
         }
       ],
-      "avatar": "https://render.worldofwarcraft.com/forever-us/character/152/5157784-avatar.jpg"
+      "avatar": "https://render.worldofwarcraft.com/forever-us/character/6925/152/5157784-avatar.jpg"
     },
     {
       "name": "Makar Skullcleaver",
@@ -920,7 +920,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796178911000,
+      "last_login": 1796182362000,
       "spec": {
         "active": "Retribution",
         "trees": [
@@ -981,8 +981,8 @@
         },
         {
           "slot": "Legs",
-          "id": 3473,
-          "name": "Runed Copper Pants",
+          "id": 2865,
+          "name": "Rough Bronze Leggings",
           "quality": "UNCOMMON"
         },
         {
@@ -993,8 +993,8 @@
         },
         {
           "slot": "Wrist",
-          "id": 14147,
-          "name": "Cavedweller Bracers",
+          "id": 286981,
+          "name": "Death Bindings",
           "quality": "RARE"
         },
         {
@@ -1011,15 +1011,9 @@
         },
         {
           "slot": "Main Hand",
-          "id": 14145,
-          "name": "Cursed Felblade",
+          "id": 15424,
+          "name": "Axe of Orgrimmar",
           "quality": "RARE"
-        },
-        {
-          "slot": "Off Hand",
-          "id": 15298,
-          "name": "Grizzly Buckler of the Gorilla",
-          "quality": "UNCOMMON"
         }
       ],
       "avatar": "https://render.worldofwarcraft.com/forever-us/character/201/1518025-avatar.jpg"
@@ -1028,7 +1022,7 @@
       "name": "Burnin Hell",
       "slug": "burnin-hell",
       "ok": true,
-      "level": 14,
+      "level": 16,
       "race": "Undead",
       "class": "Mage",
       "faction": "Horde",
@@ -1037,13 +1031,13 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796176340000,
+      "last_login": 1796182366000,
       "spec": {
         "active": "Arcane",
         "trees": [
           {
             "name": "Arcane",
-            "points": 7
+            "points": 9
           },
           {
             "name": "Frost",
@@ -1114,9 +1108,9 @@
         },
         {
           "slot": "Wrist",
-          "id": 4308,
-          "name": "Green Linen Bracers",
-          "quality": "UNCOMMON"
+          "id": 14148,
+          "name": "Crystalline Cuffs",
+          "quality": "RARE"
         },
         {
           "slot": "Hands",
@@ -1132,9 +1126,9 @@
         },
         {
           "slot": "Main Hand",
-          "id": 3277,
-          "name": "Executor Staff",
-          "quality": "COMMON"
+          "id": 15444,
+          "name": "Staff of Orgrimmar",
+          "quality": "RARE"
         },
         {
           "slot": "Ranged",
