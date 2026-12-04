@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-03T02:32:32.288Z",
+  "updated_at": "2026-12-04T04:28:38.857Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -15,7 +15,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796157882000,
+      "last_login": 1796354797000,
       "spec": {
         "active": "Demonology",
         "trees": [
@@ -69,9 +69,9 @@
       "equipment": [
         {
           "slot": "Head",
-          "id": 3732,
-          "name": "Hooded Cowl",
-          "quality": "COMMON"
+          "id": 7432,
+          "name": "Twilight Cowl of the Hierophant",
+          "quality": "UNCOMMON"
         },
         {
           "slot": "Neck",
@@ -93,9 +93,9 @@
         },
         {
           "slot": "Waist",
-          "id": 286980,
-          "name": "Rotmender's Sash",
-          "quality": "RARE"
+          "id": 7476,
+          "name": "Regal Sash of the Sorcerer",
+          "quality": "UNCOMMON"
         },
         {
           "slot": "Legs",
@@ -105,8 +105,8 @@
         },
         {
           "slot": "Feet",
-          "id": 6482,
-          "name": "Firewalker Boots",
+          "id": 14238,
+          "name": "Darkmist Boots of the Sorcerer",
           "quality": "UNCOMMON"
         },
         {
@@ -147,9 +147,9 @@
         },
         {
           "slot": "Back",
-          "id": 271719,
-          "name": "Furs of the Earthen Ring",
-          "quality": "RARE"
+          "id": 9877,
+          "name": "Sorcerer Cloak of the Sorcerer",
+          "quality": "UNCOMMON"
         },
         {
           "slot": "Main Hand",
@@ -164,13 +164,13 @@
           "quality": "UNCOMMON"
         }
       ],
-      "avatar": "https://render.worldofwarcraft.com/forever-us/character/95/635487-avatar.jpg"
+      "avatar": "https://render.worldofwarcraft.com/forever-us/character/6923/95/635487-avatar.jpg"
     },
     {
       "name": "Bone Mender",
       "slug": "bone-mender",
       "ok": true,
-      "level": 35,
+      "level": 36,
       "race": "Undead",
       "class": "Priest",
       "faction": "Horde",
@@ -179,7 +179,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796010708000,
+      "last_login": 1796354795000,
       "spec": {
         "active": "Shadow Magic",
         "trees": [
@@ -189,7 +189,7 @@
           },
           {
             "name": "Shadow Magic",
-            "points": 28
+            "points": 29
           }
         ]
       },
@@ -204,7 +204,7 @@
         {
           "name": "Herbalism",
           "kind": "primary",
-          "skill": 175,
+          "skill": 178,
           "max": 225,
           "tier": "Herbalism"
         },
@@ -275,8 +275,8 @@
         },
         {
           "slot": "Feet",
-          "id": 6482,
-          "name": "Firewalker Boots",
+          "id": 7434,
+          "name": "Twilight Boots of the Elder",
           "quality": "UNCOMMON"
         },
         {
@@ -329,18 +329,18 @@
         },
         {
           "slot": "Ranged",
-          "id": 5250,
-          "name": "Charred Wand",
+          "id": 5215,
+          "name": "Ember Wand of the Prophet",
           "quality": "UNCOMMON"
         }
       ],
-      "avatar": "https://render.worldofwarcraft.com/forever-us/character/53/1517877-avatar.jpg"
+      "avatar": "https://render.worldofwarcraft.com/forever-us/character/6925/53/1517877-avatar.jpg"
     },
     {
       "name": "Kaelor Highwind",
       "slug": "kaelor-highwind",
       "ok": true,
-      "level": 48,
+      "level": 49,
       "race": "Windshaper Skyborne",
       "class": "Hunter",
       "faction": "Horde",
@@ -349,7 +349,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796263525000,
+      "last_login": 1796287171000,
       "spec": {
         "active": "Beast Mastery",
         "trees": [
@@ -359,7 +359,7 @@
           },
           {
             "name": "Marksmanship",
-            "points": 13
+            "points": 14
           }
         ]
       },
@@ -374,7 +374,7 @@
         {
           "name": "Skinning",
           "kind": "primary",
-          "skill": 290,
+          "skill": 296,
           "max": 300,
           "tier": "Skinning"
         },
@@ -525,7 +525,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796263531000,
+      "last_login": 1796287175000,
       "spec": {
         "active": "Feral Combat",
         "trees": [
@@ -1173,7 +1173,7 @@
       "name": "Kruul Ironhide",
       "slug": "kruul-ironhide",
       "ok": true,
-      "level": 15,
+      "level": 18,
       "race": "Tauren",
       "class": "Warrior",
       "faction": "Horde",
@@ -1182,13 +1182,13 @@
       "guild": null,
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796162958000,
+      "last_login": 1796332308000,
       "spec": {
         "active": "Protection",
         "trees": [
           {
             "name": "Protection",
-            "points": 11
+            "points": 14
           }
         ]
       },
@@ -1196,7 +1196,7 @@
         {
           "name": "Mining",
           "kind": "primary",
-          "skill": 63,
+          "skill": 66,
           "max": 75,
           "tier": "Mining"
         },
@@ -1230,6 +1230,12 @@
           "quality": "UNCOMMON"
         },
         {
+          "slot": "Shoulders",
+          "id": 3480,
+          "name": "Rough Bronze Shoulders",
+          "quality": "UNCOMMON"
+        },
+        {
           "slot": "Shirt",
           "id": 5107,
           "name": "Deckhand's Shirt",
@@ -1237,8 +1243,8 @@
         },
         {
           "slot": "Chest",
-          "id": 15487,
-          "name": "War Torn Tunic of Strength",
+          "id": 14730,
+          "name": "War Paint Chestpiece",
           "quality": "UNCOMMON"
         },
         {
@@ -1249,8 +1255,8 @@
         },
         {
           "slot": "Legs",
-          "id": 3473,
-          "name": "Runed Copper Pants",
+          "id": 2865,
+          "name": "Rough Bronze Leggings",
           "quality": "UNCOMMON"
         },
         {
@@ -1273,36 +1279,36 @@
         },
         {
           "slot": "Back",
-          "id": 15299,
-          "name": "Grizzly Cape",
-          "quality": "COMMON"
-        },
-        {
-          "slot": "Main Hand",
-          "id": 7326,
-          "name": "Thun'grim's Axe",
+          "id": 5343,
+          "name": "Barkeeper's Cloak",
           "quality": "UNCOMMON"
         },
         {
+          "slot": "Main Hand",
+          "id": 272998,
+          "name": "Bone Knuckles",
+          "quality": "RARE"
+        },
+        {
           "slot": "Off Hand",
-          "id": 3651,
-          "name": "Veteran Shield",
+          "id": 5325,
+          "name": "Welding Shield",
           "quality": "UNCOMMON"
         },
         {
           "slot": "Ranged",
-          "id": 8180,
-          "name": "Hunting Bow",
+          "id": 5346,
+          "name": "Orcish Battle Bow",
           "quality": "UNCOMMON"
         }
       ],
-      "avatar": "https://render.worldofwarcraft.com/forever-us/character/146/90859922-avatar.jpg"
+      "avatar": "https://render.worldofwarcraft.com/forever-us/character/6923/146/90859922-avatar.jpg"
     },
     {
       "name": "Kynd Stormhide",
       "slug": "kynd-stormhide",
       "ok": true,
-      "level": 15,
+      "level": 18,
       "race": "Tauren",
       "class": "Shaman",
       "faction": "Horde",
@@ -1311,13 +1317,13 @@
       "guild": null,
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796162960000,
+      "last_login": 1796333879000,
       "spec": {
         "active": "Enhancement",
         "trees": [
           {
             "name": "Enhancement",
-            "points": 11
+            "points": 14
           }
         ]
       },
@@ -1346,51 +1352,51 @@
         },
         {
           "slot": "Chest",
-          "id": 3288,
-          "name": "Tribal Vest",
+          "id": 2985,
+          "name": "Inscribed Leather Breastplate",
           "quality": "UNCOMMON"
         },
         {
           "slot": "Waist",
-          "id": 5275,
-          "name": "Binding Girdle",
+          "id": 6382,
+          "name": "Forest Leather Belt",
           "quality": "UNCOMMON"
         },
         {
           "slot": "Legs",
-          "id": 4970,
-          "name": "Rough-hewn Kodo Leggings",
-          "quality": "COMMON"
+          "id": 5327,
+          "name": "Greasy Tinker's Pants",
+          "quality": "UNCOMMON"
         },
         {
           "slot": "Feet",
-          "id": 4906,
-          "name": "Rainwalker Boots",
-          "quality": "COMMON"
+          "id": 15111,
+          "name": "Rigid Moccasins of the Eagle",
+          "quality": "UNCOMMON"
         },
         {
           "slot": "Wrist",
-          "id": 281270,
-          "name": "Thra's Friendship Bracelet",
+          "id": 15453,
+          "name": "Savannah Bracers",
           "quality": "UNCOMMON"
         },
         {
           "slot": "Hands",
-          "id": 15300,
-          "name": "Grizzly Gloves",
-          "quality": "COMMON"
+          "id": 6554,
+          "name": "Bard's Gloves of Strength",
+          "quality": "UNCOMMON"
         },
         {
           "slot": "Back",
-          "id": 1421,
-          "name": "Worn Hide Cloak",
-          "quality": "POOR"
+          "id": 9812,
+          "name": "Fortified Cloak of the Gorilla",
+          "quality": "UNCOMMON"
         },
         {
           "slot": "Main Hand",
-          "id": 6214,
-          "name": "Heavy Copper Maul",
-          "quality": "UNCOMMON"
+          "id": 15424,
+          "name": "Axe of Orgrimmar",
+          "quality": "RARE"
         },
         {
           "slot": "Ranged",
@@ -1399,7 +1405,7 @@
           "quality": "UNCOMMON"
         }
       ],
-      "avatar": "https://render.worldofwarcraft.com/forever-us/character/251/90875387-avatar.jpg"
+      "avatar": "https://render.worldofwarcraft.com/forever-us/character/6925/251/90875387-avatar.jpg"
     }
   ]
 }
