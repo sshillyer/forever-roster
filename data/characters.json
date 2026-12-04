@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-04T14:58:53.704Z",
+  "updated_at": "2026-12-04T22:33:52.253Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -349,7 +349,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796373441000,
+      "last_login": 1796423347000,
       "spec": {
         "active": "Beast Mastery",
         "trees": [
@@ -382,7 +382,7 @@
           "name": "Cooking",
           "kind": "secondary",
           "skill": 225,
-          "max": 225,
+          "max": 300,
           "tier": "Cooking"
         },
         {
@@ -525,7 +525,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796373438000,
+      "last_login": 1796418467000,
       "spec": {
         "active": "Feral Combat",
         "trees": [
@@ -547,7 +547,7 @@
         {
           "name": "Mining",
           "kind": "primary",
-          "skill": 170,
+          "skill": 171,
           "max": 225,
           "tier": "Mining"
         },
@@ -624,8 +624,8 @@
         },
         {
           "slot": "Wrist",
-          "id": 274599,
-          "name": "Oathbound Bracers",
+          "id": 270032,
+          "name": "Cultist's Armguards",
           "quality": "RARE"
         },
         {
