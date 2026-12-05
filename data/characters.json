@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-04T22:33:52.253Z",
+  "updated_at": "2026-12-05T07:57:25.321Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -340,7 +340,7 @@
       "name": "Kaelor Highwind",
       "slug": "kaelor-highwind",
       "ok": true,
-      "level": 49,
+      "level": 50,
       "race": "Windshaper Skyborne",
       "class": "Hunter",
       "faction": "Horde",
@@ -349,7 +349,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796423347000,
+      "last_login": 1796437521000,
       "spec": {
         "active": "Beast Mastery",
         "trees": [
@@ -359,7 +359,7 @@
           },
           {
             "name": "Marksmanship",
-            "points": 14
+            "points": 15
           }
         ]
       },
@@ -516,7 +516,7 @@
       "name": "Vaelor Highwind",
       "slug": "vaelor-highwind",
       "ok": true,
-      "level": 48,
+      "level": 49,
       "race": "Windshaper Skyborne",
       "class": "Druid",
       "faction": "Horde",
@@ -525,7 +525,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796418467000,
+      "last_login": 1796450516000,
       "spec": {
         "active": "Feral Combat",
         "trees": [
@@ -539,7 +539,7 @@
           },
           {
             "name": "Restoration",
-            "points": 3
+            "points": 4
           }
         ]
       },
@@ -624,8 +624,8 @@
         },
         {
           "slot": "Wrist",
-          "id": 270032,
-          "name": "Cultist's Armguards",
+          "id": 274599,
+          "name": "Oathbound Bracers",
           "quality": "RARE"
         },
         {
@@ -636,8 +636,8 @@
         },
         {
           "slot": "Ring 1",
-          "id": 6414,
-          "name": "Seal of Sylvanas",
+          "id": 9533,
+          "name": "Masons Fraternity Ring",
           "quality": "RARE"
         },
         {
@@ -648,8 +648,8 @@
         },
         {
           "slot": "Trinket 1",
-          "id": 276895,
-          "name": "Transformative Cocoon",
+          "id": 11122,
+          "name": "Carrot on a Stick",
           "quality": "UNCOMMON"
         },
         {
@@ -660,8 +660,8 @@
         },
         {
           "slot": "Back",
-          "id": 11858,
-          "name": "Battlehard Cape",
+          "id": 8215,
+          "name": "Wild Leather Cloak of the Beast",
           "quality": "UNCOMMON"
         },
         {
@@ -1031,7 +1031,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796182366000,
+      "last_login": 1796430292000,
       "spec": {
         "active": "Arcane",
         "trees": [
@@ -1137,7 +1137,7 @@
           "quality": "UNCOMMON"
         }
       ],
-      "avatar": "https://render.worldofwarcraft.com/forever-us/character/113/1614449-avatar.jpg"
+      "avatar": "https://render.worldofwarcraft.com/forever-us/character/6925/113/1614449-avatar.jpg"
     },
     {
       "name": "Encrypt Dead",
