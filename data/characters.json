@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-05T07:57:25.321Z",
+  "updated_at": "2026-12-05T18:06:30.543Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -349,7 +349,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796437521000,
+      "last_login": 1796459886000,
       "spec": {
         "active": "Beast Mastery",
         "trees": [
@@ -439,8 +439,8 @@
         },
         {
           "slot": "Legs",
-          "id": 9624,
-          "name": "Triprunner Dungarees",
+          "id": 17754,
+          "name": "Infernal Trickster Leggings",
           "quality": "RARE"
         },
         {
@@ -499,8 +499,8 @@
         },
         {
           "slot": "Ranged",
-          "id": 9400,
-          "name": "Baelog's Shortbow",
+          "id": 17753,
+          "name": "Verdant Keeper's Aim",
           "quality": "RARE"
         },
         {
