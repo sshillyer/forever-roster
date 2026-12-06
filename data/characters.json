@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-05T18:06:30.543Z",
+  "updated_at": "2026-12-06T00:12:32.261Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -340,7 +340,7 @@
       "name": "Kaelor Highwind",
       "slug": "kaelor-highwind",
       "ok": true,
-      "level": 50,
+      "level": 51,
       "race": "Windshaper Skyborne",
       "class": "Hunter",
       "faction": "Horde",
@@ -349,7 +349,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796459886000,
+      "last_login": 1796514210000,
       "spec": {
         "active": "Beast Mastery",
         "trees": [
@@ -359,7 +359,7 @@
           },
           {
             "name": "Marksmanship",
-            "points": 15
+            "points": 16
           }
         ]
       },
@@ -525,7 +525,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796450516000,
+      "last_login": 1796509114000,
       "spec": {
         "active": "Feral Combat",
         "trees": [
@@ -911,7 +911,7 @@
       "name": "Dread Reckoning",
       "slug": "dread-reckoning",
       "ok": true,
-      "level": 16,
+      "level": 17,
       "race": "Undead",
       "class": "Paladin",
       "faction": "Horde",
@@ -920,13 +920,13 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796182362000,
+      "last_login": 1796506410000,
       "spec": {
         "active": "Retribution",
         "trees": [
           {
             "name": "Retribution",
-            "points": 12
+            "points": 13
           }
         ]
       },
@@ -934,7 +934,7 @@
         {
           "name": "Mining",
           "kind": "primary",
-          "skill": 115,
+          "skill": 117,
           "max": 150,
           "tier": "Mining"
         },
@@ -962,6 +962,12 @@
       ],
       "equipment": [
         {
+          "slot": "Shoulders",
+          "id": 1752,
+          "name": "Linked Chain Shoulderpads",
+          "quality": "POOR"
+        },
+        {
           "slot": "Shirt",
           "id": 6125,
           "name": "Brawler's Harness",
@@ -969,20 +975,20 @@
         },
         {
           "slot": "Chest",
-          "id": 10421,
-          "name": "Rough Copper Vest",
+          "id": 3306,
+          "name": "Brackwater Vest",
           "quality": "UNCOMMON"
         },
         {
           "slot": "Waist",
-          "id": 2857,
-          "name": "Runed Copper Belt",
+          "id": 4697,
+          "name": "Burnished Girdle",
           "quality": "UNCOMMON"
         },
         {
           "slot": "Legs",
-          "id": 2865,
-          "name": "Rough Bronze Leggings",
+          "id": 14727,
+          "name": "War Paint Legguards",
           "quality": "UNCOMMON"
         },
         {
@@ -999,8 +1005,8 @@
         },
         {
           "slot": "Hands",
-          "id": 3472,
-          "name": "Runed Copper Gauntlets",
+          "id": 9787,
+          "name": "Raider's Gauntlets of Power",
           "quality": "UNCOMMON"
         },
         {
@@ -1016,7 +1022,7 @@
           "quality": "RARE"
         }
       ],
-      "avatar": "https://render.worldofwarcraft.com/forever-us/character/201/1518025-avatar.jpg"
+      "avatar": "https://render.worldofwarcraft.com/forever-us/character/6923/201/1518025-avatar.jpg"
     },
     {
       "name": "Burnin Hell",
@@ -1031,7 +1037,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796430292000,
+      "last_login": 1796506407000,
       "spec": {
         "active": "Arcane",
         "trees": [
@@ -1049,14 +1055,14 @@
         {
           "name": "Skinning",
           "kind": "primary",
-          "skill": 96,
+          "skill": 108,
           "max": 150,
           "tier": "Skinning"
         },
         {
           "name": "Herbalism",
           "kind": "primary",
-          "skill": 30,
+          "skill": 31,
           "max": 75,
           "tier": "Herbalism"
         },
@@ -1084,15 +1090,15 @@
         },
         {
           "slot": "Chest",
-          "id": 6528,
-          "name": "Spellbinder Robe",
+          "id": 2582,
+          "name": "Green Woolen Vest",
           "quality": "UNCOMMON"
         },
         {
           "slot": "Waist",
-          "id": 11848,
-          "name": "Flax Belt",
-          "quality": "COMMON"
+          "id": 14131,
+          "name": "Ritual Belt of the Sorcerer",
+          "quality": "UNCOMMON"
         },
         {
           "slot": "Legs",
@@ -1102,15 +1108,15 @@
         },
         {
           "slot": "Feet",
-          "id": 2569,
-          "name": "Linen Boots",
+          "id": 4312,
+          "name": "Soft-soled Linen Boots",
           "quality": "UNCOMMON"
         },
         {
           "slot": "Wrist",
-          "id": 14148,
-          "name": "Crystalline Cuffs",
-          "quality": "RARE"
+          "id": 14122,
+          "name": "Ritual Bands of the Sorcerer",
+          "quality": "UNCOMMON"
         },
         {
           "slot": "Hands",
@@ -1120,8 +1126,8 @@
         },
         {
           "slot": "Back",
-          "id": 3322,
-          "name": "Wispy Cloak",
+          "id": 14167,
+          "name": "Buccaneer's Cape of Arcane Wrath",
           "quality": "UNCOMMON"
         },
         {
@@ -1132,8 +1138,8 @@
         },
         {
           "slot": "Ranged",
-          "id": 5212,
-          "name": "Blazing Wand",
+          "id": 11288,
+          "name": "Greater Magic Wand",
           "quality": "UNCOMMON"
         }
       ],
