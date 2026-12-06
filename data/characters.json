@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-06T07:44:15.045Z",
+  "updated_at": "2026-12-06T17:57:38.821Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -340,7 +340,7 @@
       "name": "Kaelor Highwind",
       "slug": "kaelor-highwind",
       "ok": true,
-      "level": 51,
+      "level": 52,
       "race": "Windshaper Skyborne",
       "class": "Hunter",
       "faction": "Horde",
@@ -349,7 +349,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796522158000,
+      "last_login": 1796556274000,
       "spec": {
         "active": "Beast Mastery",
         "trees": [
@@ -359,7 +359,7 @@
           },
           {
             "name": "Marksmanship",
-            "points": 16
+            "points": 17
           }
         ]
       },
@@ -381,7 +381,7 @@
         {
           "name": "Cooking",
           "kind": "secondary",
-          "skill": 225,
+          "skill": 249,
           "max": 300,
           "tier": "Cooking"
         },
@@ -389,7 +389,7 @@
           "name": "Fishing",
           "kind": "secondary",
           "skill": 225,
-          "max": 225,
+          "max": 300,
           "tier": "Fishing"
         },
         {
@@ -451,8 +451,8 @@
         },
         {
           "slot": "Wrist",
-          "id": 274599,
-          "name": "Oathbound Bracers",
+          "id": 272186,
+          "name": "Overgrown Cuffs",
           "quality": "RARE"
         },
         {
@@ -516,7 +516,7 @@
       "name": "Vaelor Highwind",
       "slug": "vaelor-highwind",
       "ok": true,
-      "level": 50,
+      "level": 51,
       "race": "Windshaper Skyborne",
       "class": "Druid",
       "faction": "Horde",
@@ -525,7 +525,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796534680000,
+      "last_login": 1796556277000,
       "spec": {
         "active": "Feral Combat",
         "trees": [
@@ -539,7 +539,7 @@
           },
           {
             "name": "Restoration",
-            "points": 5
+            "points": 6
           }
         ]
       },
@@ -554,7 +554,7 @@
         {
           "name": "Herbalism",
           "kind": "primary",
-          "skill": 172,
+          "skill": 174,
           "max": 225,
           "tier": "Herbalism"
         },
