@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-06T17:57:38.821Z",
+  "updated_at": "2026-12-07T00:20:31.034Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -179,7 +179,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796354795000,
+      "last_login": 1796601951000,
       "spec": {
         "active": "Shadow Magic",
         "trees": [
@@ -340,7 +340,7 @@
       "name": "Kaelor Highwind",
       "slug": "kaelor-highwind",
       "ok": true,
-      "level": 52,
+      "level": 53,
       "race": "Windshaper Skyborne",
       "class": "Hunter",
       "faction": "Horde",
@@ -349,7 +349,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796556274000,
+      "last_login": 1796602416000,
       "spec": {
         "active": "Beast Mastery",
         "trees": [
@@ -359,7 +359,7 @@
           },
           {
             "name": "Marksmanship",
-            "points": 17
+            "points": 18
           }
         ]
       },
@@ -525,7 +525,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796556277000,
+      "last_login": 1796595617000,
       "spec": {
         "active": "Feral Combat",
         "trees": [
