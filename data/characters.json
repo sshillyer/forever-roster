@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-07T00:20:31.034Z",
+  "updated_at": "2026-12-07T13:41:37.389Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -349,7 +349,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796602416000,
+      "last_login": 1796626604000,
       "spec": {
         "active": "Beast Mastery",
         "trees": [
@@ -457,8 +457,8 @@
         },
         {
           "slot": "Hands",
-          "id": 270075,
-          "name": "Fists of Impending Doom",
+          "id": 11918,
+          "name": "Grotslab Gloves",
           "quality": "UNCOMMON"
         },
         {
@@ -516,7 +516,7 @@
       "name": "Vaelor Highwind",
       "slug": "vaelor-highwind",
       "ok": true,
-      "level": 51,
+      "level": 52,
       "race": "Windshaper Skyborne",
       "class": "Druid",
       "faction": "Horde",
@@ -525,7 +525,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796595617000,
+      "last_login": 1796626598000,
       "spec": {
         "active": "Feral Combat",
         "trees": [
@@ -539,7 +539,7 @@
           },
           {
             "name": "Restoration",
-            "points": 6
+            "points": 7
           }
         ]
       },
@@ -554,7 +554,7 @@
         {
           "name": "Herbalism",
           "kind": "primary",
-          "skill": 174,
+          "skill": 175,
           "max": 225,
           "tier": "Herbalism"
         },
@@ -588,9 +588,9 @@
         },
         {
           "slot": "Shoulders",
-          "id": 7532,
-          "name": "Cabalist Spaulders of the Beast",
-          "quality": "UNCOMMON"
+          "id": 276741,
+          "name": "Defias Enforcer's Shoulderpads",
+          "quality": "RARE"
         },
         {
           "slot": "Shirt",
@@ -606,21 +606,21 @@
         },
         {
           "slot": "Waist",
-          "id": 15161,
-          "name": "Imposing Belt of the Champion",
+          "id": 17778,
+          "name": "Sagebrush Girdle",
           "quality": "UNCOMMON"
         },
         {
           "slot": "Legs",
-          "id": 8212,
-          "name": "Wild Leather Leggings of the Champion",
-          "quality": "UNCOMMON"
+          "id": 276746,
+          "name": "Defias Enforcer's Legguards",
+          "quality": "RARE"
         },
         {
           "slot": "Feet",
-          "id": 270104,
-          "name": "Stonewalker's Slippers",
-          "quality": "UNCOMMON"
+          "id": 287021,
+          "name": "Defias Enforcer's Prowlers",
+          "quality": "RARE"
         },
         {
           "slot": "Wrist",
@@ -636,8 +636,8 @@
         },
         {
           "slot": "Ring 1",
-          "id": 9533,
-          "name": "Masons Fraternity Ring",
+          "id": 276734,
+          "name": "Wrex's Pinky Ring",
           "quality": "RARE"
         },
         {
@@ -660,14 +660,14 @@
         },
         {
           "slot": "Back",
-          "id": 17739,
-          "name": "Grovekeeper's Drape",
-          "quality": "RARE"
+          "id": 8215,
+          "name": "Wild Leather Cloak of the Beast",
+          "quality": "UNCOMMON"
         },
         {
           "slot": "Main Hand",
-          "id": 17766,
-          "name": "Princess Theradras' Scepter",
+          "id": 276732,
+          "name": "Alcaz Willcrusher",
           "quality": "RARE"
         }
       ],
