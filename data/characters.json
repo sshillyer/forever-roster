@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-08T04:28:10.819Z",
+  "updated_at": "2026-12-08T18:40:27.206Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -340,7 +340,7 @@
       "name": "Kaelor Highwind",
       "slug": "kaelor-highwind",
       "ok": true,
-      "level": 53,
+      "level": 54,
       "race": "Windshaper Skyborne",
       "class": "Hunter",
       "faction": "Horde",
@@ -349,7 +349,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796700066000,
+      "last_login": 1796721001000,
       "spec": {
         "active": "Beast Mastery",
         "trees": [
@@ -359,7 +359,7 @@
           },
           {
             "name": "Marksmanship",
-            "points": 13
+            "points": 14
           }
         ]
       },
@@ -516,7 +516,7 @@
       "name": "Vaelor Highwind",
       "slug": "vaelor-highwind",
       "ok": true,
-      "level": 52,
+      "level": 53,
       "race": "Windshaper Skyborne",
       "class": "Druid",
       "faction": "Horde",
@@ -525,7 +525,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796697898000,
+      "last_login": 1796720995000,
       "spec": {
         "active": "Feral Combat",
         "trees": [
@@ -539,7 +539,7 @@
           },
           {
             "name": "Restoration",
-            "points": 7
+            "points": 8
           }
         ]
       },
@@ -686,7 +686,7 @@
       "guild": null,
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1795595171000,
+      "last_login": 1796754948000,
       "spec": {
         "active": "Protection",
         "trees": [
@@ -788,7 +788,7 @@
           "quality": "UNCOMMON"
         }
       ],
-      "avatar": "https://render.worldofwarcraft.com/forever-us/character/144/5400208-avatar.jpg"
+      "avatar": "https://render.worldofwarcraft.com/forever-us/character/6923/144/5400208-avatar.jpg"
     },
     {
       "name": "Lokar Stormhowl",
