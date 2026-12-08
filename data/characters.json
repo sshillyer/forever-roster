@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-07T13:41:37.389Z",
+  "updated_at": "2026-12-08T04:28:10.819Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -15,7 +15,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796354797000,
+      "last_login": 1796696086000,
       "spec": {
         "active": "Demonology",
         "trees": [
@@ -349,7 +349,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796626604000,
+      "last_login": 1796700066000,
       "spec": {
         "active": "Beast Mastery",
         "trees": [
@@ -359,7 +359,7 @@
           },
           {
             "name": "Marksmanship",
-            "points": 18
+            "points": 13
           }
         ]
       },
@@ -367,8 +367,8 @@
         {
           "name": "Leatherworking",
           "kind": "primary",
-          "skill": 195,
-          "max": 225,
+          "skill": 250,
+          "max": 300,
           "tier": "Leatherworking"
         },
         {
@@ -381,14 +381,14 @@
         {
           "name": "Cooking",
           "kind": "secondary",
-          "skill": 249,
+          "skill": 300,
           "max": 300,
           "tier": "Cooking"
         },
         {
           "name": "Fishing",
           "kind": "secondary",
-          "skill": 225,
+          "skill": 272,
           "max": 300,
           "tier": "Fishing"
         },
@@ -525,7 +525,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796626598000,
+      "last_login": 1796697898000,
       "spec": {
         "active": "Feral Combat",
         "trees": [
