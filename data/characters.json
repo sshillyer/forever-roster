@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-09T05:52:47.927Z",
+  "updated_at": "2026-12-09T21:14:42.594Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -340,7 +340,7 @@
       "name": "Kaelor Highwind",
       "slug": "kaelor-highwind",
       "ok": true,
-      "level": 54,
+      "level": 55,
       "race": "Windshaper Skyborne",
       "class": "Hunter",
       "faction": "Horde",
@@ -349,7 +349,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796784744000,
+      "last_login": 1796805051000,
       "spec": {
         "active": "Beast Mastery",
         "trees": [
@@ -359,7 +359,7 @@
           },
           {
             "name": "Marksmanship",
-            "points": 14
+            "points": 15
           }
         ]
       },
@@ -516,7 +516,7 @@
       "name": "Vaelor Highwind",
       "slug": "vaelor-highwind",
       "ok": true,
-      "level": 53,
+      "level": 54,
       "race": "Windshaper Skyborne",
       "class": "Druid",
       "faction": "Horde",
@@ -525,7 +525,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796784743000,
+      "last_login": 1796805049000,
       "spec": {
         "active": "Feral Combat",
         "trees": [
@@ -539,7 +539,7 @@
           },
           {
             "name": "Restoration",
-            "points": 8
+            "points": 9
           }
         ]
       },
@@ -554,7 +554,7 @@
         {
           "name": "Herbalism",
           "kind": "primary",
-          "skill": 175,
+          "skill": 177,
           "max": 225,
           "tier": "Herbalism"
         },
