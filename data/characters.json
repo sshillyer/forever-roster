@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-08T18:40:27.206Z",
+  "updated_at": "2026-12-09T05:52:47.927Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -349,7 +349,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796721001000,
+      "last_login": 1796784744000,
       "spec": {
         "active": "Beast Mastery",
         "trees": [
@@ -525,7 +525,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796720995000,
+      "last_login": 1796784743000,
       "spec": {
         "active": "Feral Combat",
         "trees": [
@@ -1179,7 +1179,7 @@
       "name": "Kruul Ironhide",
       "slug": "kruul-ironhide",
       "ok": true,
-      "level": 18,
+      "level": 21,
       "race": "Tauren",
       "class": "Warrior",
       "faction": "Horde",
@@ -1188,13 +1188,13 @@
       "guild": null,
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796332308000,
+      "last_login": 1796770344000,
       "spec": {
         "active": "Protection",
         "trees": [
           {
             "name": "Protection",
-            "points": 14
+            "points": 17
           }
         ]
       },
@@ -1202,8 +1202,8 @@
         {
           "name": "Mining",
           "kind": "primary",
-          "skill": 66,
-          "max": 75,
+          "skill": 69,
+          "max": 150,
           "tier": "Mining"
         },
         {
@@ -1255,14 +1255,14 @@
         },
         {
           "slot": "Waist",
-          "id": 2857,
-          "name": "Runed Copper Belt",
-          "quality": "UNCOMMON"
+          "id": 271201,
+          "name": "Atrophic Girdle",
+          "quality": "RARE"
         },
         {
           "slot": "Legs",
-          "id": 2865,
-          "name": "Rough Bronze Leggings",
+          "id": 14727,
+          "name": "War Paint Legguards",
           "quality": "UNCOMMON"
         },
         {
@@ -1273,14 +1273,20 @@
         },
         {
           "slot": "Wrist",
-          "id": 281273,
-          "name": "Migi's Friendship Bracelet",
-          "quality": "UNCOMMON"
+          "id": 286981,
+          "name": "Death Bindings",
+          "quality": "RARE"
         },
         {
           "slot": "Hands",
-          "id": 15491,
-          "name": "Bloodspattered Gloves of Power",
+          "id": 14747,
+          "name": "Hulking Gauntlets",
+          "quality": "UNCOMMON"
+        },
+        {
+          "slot": "Ring 1",
+          "id": 279867,
+          "name": "Slain Baron's Signet",
           "quality": "UNCOMMON"
         },
         {
@@ -1291,15 +1297,15 @@
         },
         {
           "slot": "Main Hand",
-          "id": 272998,
-          "name": "Bone Knuckles",
+          "id": 271218,
+          "name": "Vileblood Scimitar",
           "quality": "RARE"
         },
         {
           "slot": "Off Hand",
-          "id": 5325,
-          "name": "Welding Shield",
-          "quality": "UNCOMMON"
+          "id": 271213,
+          "name": "Mirror of Rath'mael",
+          "quality": "RARE"
         },
         {
           "slot": "Ranged",
@@ -1314,7 +1320,7 @@
       "name": "Kynd Stormhide",
       "slug": "kynd-stormhide",
       "ok": true,
-      "level": 18,
+      "level": 21,
       "race": "Tauren",
       "class": "Shaman",
       "faction": "Horde",
@@ -1323,22 +1329,29 @@
       "guild": null,
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796333879000,
+      "last_login": 1796778211000,
       "spec": {
         "active": "Enhancement",
         "trees": [
           {
             "name": "Enhancement",
-            "points": 14
+            "points": 17
           }
         ]
       },
       "professions": [
         {
+          "name": "Leatherworking",
+          "kind": "primary",
+          "skill": 1,
+          "max": 75,
+          "tier": "Leatherworking"
+        },
+        {
           "name": "Skinning",
           "kind": "primary",
-          "skill": 75,
-          "max": 75,
+          "skill": 92,
+          "max": 150,
           "tier": "Skinning"
         },
         {
@@ -1350,6 +1363,12 @@
         }
       ],
       "equipment": [
+        {
+          "slot": "Shoulders",
+          "id": 4251,
+          "name": "Hillman's Shoulders",
+          "quality": "UNCOMMON"
+        },
         {
           "slot": "Shirt",
           "id": 154,
@@ -1393,6 +1412,12 @@
           "quality": "UNCOMMON"
         },
         {
+          "slot": "Ring 1",
+          "id": 279867,
+          "name": "Slain Baron's Signet",
+          "quality": "UNCOMMON"
+        },
+        {
           "slot": "Back",
           "id": 9812,
           "name": "Fortified Cloak of the Gorilla",
@@ -1400,8 +1425,8 @@
         },
         {
           "slot": "Main Hand",
-          "id": 15424,
-          "name": "Axe of Orgrimmar",
+          "id": 251533,
+          "name": "Forsaken Greataxe",
           "quality": "RARE"
         },
         {
