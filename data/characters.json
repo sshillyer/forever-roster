@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-09T21:14:42.594Z",
+  "updated_at": "2026-12-10T09:47:34.925Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -349,7 +349,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796805051000,
+      "last_login": 1796874709000,
       "spec": {
         "active": "Beast Mastery",
         "trees": [
@@ -388,7 +388,7 @@
         {
           "name": "Fishing",
           "kind": "secondary",
-          "skill": 272,
+          "skill": 289,
           "max": 300,
           "tier": "Fishing"
         },
@@ -525,7 +525,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796805049000,
+      "last_login": 1796875838000,
       "spec": {
         "active": "Feral Combat",
         "trees": [
