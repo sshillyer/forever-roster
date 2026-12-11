@@ -1,12 +1,12 @@
 {
   "region": "us",
-  "updated_at": "2026-12-10T09:47:34.925Z",
+  "updated_at": "2026-12-11T05:57:27.845Z",
   "characters": [
     {
       "name": "Rotten Hell",
       "slug": "rotten-hell",
       "ok": true,
-      "level": 36,
+      "level": 37,
       "race": "Undead",
       "class": "Warlock",
       "faction": "Horde",
@@ -15,13 +15,13 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796696086000,
+      "last_login": 1796936114000,
       "spec": {
         "active": "Demonology",
         "trees": [
           {
             "name": "Affliction",
-            "points": 1
+            "points": 2
           },
           {
             "name": "Demonology",
@@ -75,8 +75,8 @@
         },
         {
           "slot": "Neck",
-          "id": 281265,
-          "name": "Roadwatcher's Confidence",
+          "id": 15690,
+          "name": "Kodobone Necklace",
           "quality": "UNCOMMON"
         },
         {
@@ -170,7 +170,7 @@
       "name": "Bone Mender",
       "slug": "bone-mender",
       "ok": true,
-      "level": 36,
+      "level": 37,
       "race": "Undead",
       "class": "Priest",
       "faction": "Horde",
@@ -179,7 +179,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796601951000,
+      "last_login": 1796934307000,
       "spec": {
         "active": "Shadow Magic",
         "trees": [
@@ -189,7 +189,7 @@
           },
           {
             "name": "Shadow Magic",
-            "points": 29
+            "points": 31
           }
         ]
       },
@@ -239,8 +239,8 @@
         },
         {
           "slot": "Neck",
-          "id": 281265,
-          "name": "Roadwatcher's Confidence",
+          "id": 15690,
+          "name": "Kodobone Necklace",
           "quality": "UNCOMMON"
         },
         {
@@ -349,7 +349,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796874709000,
+      "last_login": 1796963006000,
       "spec": {
         "active": "Beast Mastery",
         "trees": [
@@ -367,7 +367,7 @@
         {
           "name": "Leatherworking",
           "kind": "primary",
-          "skill": 250,
+          "skill": 251,
           "max": 300,
           "tier": "Leatherworking"
         },
@@ -395,8 +395,8 @@
         {
           "name": "First Aid",
           "kind": "secondary",
-          "skill": 92,
-          "max": 150,
+          "skill": 266,
+          "max": 300,
           "tier": "First Aid"
         }
       ],
@@ -525,7 +525,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796875838000,
+      "last_login": 1796927224000,
       "spec": {
         "active": "Feral Combat",
         "trees": [
@@ -911,7 +911,7 @@
       "name": "Dread Reckoning",
       "slug": "dread-reckoning",
       "ok": true,
-      "level": 17,
+      "level": 20,
       "race": "Undead",
       "class": "Paladin",
       "faction": "Horde",
@@ -920,13 +920,13 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796506410000,
+      "last_login": 1796968428000,
       "spec": {
         "active": "Retribution",
         "trees": [
           {
             "name": "Retribution",
-            "points": 13
+            "points": 16
           }
         ]
       },
@@ -955,17 +955,17 @@
         {
           "name": "First Aid",
           "kind": "secondary",
-          "skill": 53,
-          "max": 75,
+          "skill": 64,
+          "max": 150,
           "tier": "First Aid"
         }
       ],
       "equipment": [
         {
           "slot": "Shoulders",
-          "id": 1752,
-          "name": "Linked Chain Shoulderpads",
-          "quality": "POOR"
+          "id": 3480,
+          "name": "Rough Bronze Shoulders",
+          "quality": "UNCOMMON"
         },
         {
           "slot": "Shirt",
@@ -981,9 +981,9 @@
         },
         {
           "slot": "Waist",
-          "id": 4697,
-          "name": "Burnished Girdle",
-          "quality": "UNCOMMON"
+          "id": 285339,
+          "name": "Centaur War Chain",
+          "quality": "RARE"
         },
         {
           "slot": "Legs",
@@ -1005,20 +1005,20 @@
         },
         {
           "slot": "Hands",
-          "id": 9787,
-          "name": "Raider's Gauntlets of Power",
+          "id": 14747,
+          "name": "Hulking Gauntlets",
           "quality": "UNCOMMON"
         },
         {
           "slot": "Back",
-          "id": 273005,
-          "name": "Satyrskin Cloak",
-          "quality": "RARE"
+          "id": 15333,
+          "name": "Wrangler's Cloak of the Gorilla",
+          "quality": "UNCOMMON"
         },
         {
           "slot": "Main Hand",
-          "id": 15424,
-          "name": "Axe of Orgrimmar",
+          "id": 286977,
+          "name": "Sword of the Fallen",
           "quality": "RARE"
         }
       ],
@@ -1028,7 +1028,7 @@
       "name": "Burnin Hell",
       "slug": "burnin-hell",
       "ok": true,
-      "level": 16,
+      "level": 20,
       "race": "Undead",
       "class": "Mage",
       "faction": "Horde",
@@ -1037,13 +1037,13 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796506407000,
+      "last_login": 1796966923000,
       "spec": {
         "active": "Arcane",
         "trees": [
           {
             "name": "Arcane",
-            "points": 9
+            "points": 13
           },
           {
             "name": "Frost",
@@ -1055,14 +1055,14 @@
         {
           "name": "Skinning",
           "kind": "primary",
-          "skill": 108,
+          "skill": 130,
           "max": 150,
           "tier": "Skinning"
         },
         {
           "name": "Herbalism",
           "kind": "primary",
-          "skill": 31,
+          "skill": 34,
           "max": 75,
           "tier": "Herbalism"
         },
@@ -1082,6 +1082,12 @@
         }
       ],
       "equipment": [
+        {
+          "slot": "Shoulders",
+          "id": 4314,
+          "name": "Double-Stitched Woolen Shoulders",
+          "quality": "UNCOMMON"
+        },
         {
           "slot": "Shirt",
           "id": 6096,
