@@ -1,12 +1,12 @@
 {
   "region": "us",
-  "updated_at": "2026-12-11T05:57:27.845Z",
+  "updated_at": "2026-12-11T23:40:39.432Z",
   "characters": [
     {
       "name": "Rotten Hell",
       "slug": "rotten-hell",
       "ok": true,
-      "level": 37,
+      "level": 38,
       "race": "Undead",
       "class": "Warlock",
       "faction": "Horde",
@@ -15,13 +15,13 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796936114000,
+      "last_login": 1797024645000,
       "spec": {
         "active": "Demonology",
         "trees": [
           {
             "name": "Affliction",
-            "points": 2
+            "points": 3
           },
           {
             "name": "Demonology",
@@ -170,7 +170,7 @@
       "name": "Bone Mender",
       "slug": "bone-mender",
       "ok": true,
-      "level": 37,
+      "level": 38,
       "race": "Undead",
       "class": "Priest",
       "faction": "Horde",
@@ -179,7 +179,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796934307000,
+      "last_login": 1797025451000,
       "spec": {
         "active": "Shadow Magic",
         "trees": [
@@ -189,7 +189,7 @@
           },
           {
             "name": "Shadow Magic",
-            "points": 31
+            "points": 32
           }
         ]
       },
@@ -204,7 +204,7 @@
         {
           "name": "Herbalism",
           "kind": "primary",
-          "skill": 178,
+          "skill": 180,
           "max": 225,
           "tier": "Herbalism"
         },
@@ -911,7 +911,7 @@
       "name": "Dread Reckoning",
       "slug": "dread-reckoning",
       "ok": true,
-      "level": 20,
+      "level": 22,
       "race": "Undead",
       "class": "Paladin",
       "faction": "Horde",
@@ -920,13 +920,13 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796968428000,
+      "last_login": 1796973957000,
       "spec": {
         "active": "Retribution",
         "trees": [
           {
             "name": "Retribution",
-            "points": 16
+            "points": 18
           }
         ]
       },
@@ -1010,6 +1010,12 @@
           "quality": "UNCOMMON"
         },
         {
+          "slot": "Ring 1",
+          "id": 279867,
+          "name": "Slain Baron's Signet",
+          "quality": "UNCOMMON"
+        },
+        {
           "slot": "Back",
           "id": 15333,
           "name": "Wrangler's Cloak of the Gorilla",
@@ -1028,7 +1034,7 @@
       "name": "Burnin Hell",
       "slug": "burnin-hell",
       "ok": true,
-      "level": 20,
+      "level": 22,
       "race": "Undead",
       "class": "Mage",
       "faction": "Horde",
@@ -1037,13 +1043,13 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796966923000,
+      "last_login": 1796973836000,
       "spec": {
         "active": "Arcane",
         "trees": [
           {
             "name": "Arcane",
-            "points": 13
+            "points": 15
           },
           {
             "name": "Frost",
@@ -1056,13 +1062,13 @@
           "name": "Skinning",
           "kind": "primary",
           "skill": 130,
-          "max": 150,
+          "max": 225,
           "tier": "Skinning"
         },
         {
           "name": "Herbalism",
           "kind": "primary",
-          "skill": 34,
+          "skill": 36,
           "max": 75,
           "tier": "Herbalism"
         },
@@ -1096,8 +1102,8 @@
         },
         {
           "slot": "Chest",
-          "id": 2582,
-          "name": "Green Woolen Vest",
+          "id": 5766,
+          "name": "Lesser Wizard's Robe",
           "quality": "UNCOMMON"
         },
         {
@@ -1126,20 +1132,26 @@
         },
         {
           "slot": "Hands",
-          "id": 4307,
-          "name": "Heavy Linen Gloves",
+          "id": 279877,
+          "name": "Blight Gloves",
+          "quality": "UNCOMMON"
+        },
+        {
+          "slot": "Ring 1",
+          "id": 279867,
+          "name": "Slain Baron's Signet",
           "quality": "UNCOMMON"
         },
         {
           "slot": "Back",
-          "id": 14167,
-          "name": "Buccaneer's Cape of Arcane Wrath",
+          "id": 14188,
+          "name": "Raincaller Cloak of the Physician",
           "quality": "UNCOMMON"
         },
         {
           "slot": "Main Hand",
-          "id": 15444,
-          "name": "Staff of Orgrimmar",
+          "id": 251534,
+          "name": "Gnarled Necromancer's Staff",
           "quality": "RARE"
         },
         {
