@@ -1,12 +1,12 @@
 {
   "region": "us",
-  "updated_at": "2026-12-11T23:40:39.432Z",
+  "updated_at": "2026-12-12T14:53:17.256Z",
   "characters": [
     {
       "name": "Rotten Hell",
       "slug": "rotten-hell",
       "ok": true,
-      "level": 38,
+      "level": 40,
       "race": "Undead",
       "class": "Warlock",
       "faction": "Horde",
@@ -15,13 +15,13 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797024645000,
+      "last_login": 1797069766000,
       "spec": {
         "active": "Demonology",
         "trees": [
           {
             "name": "Affliction",
-            "points": 3
+            "points": 5
           },
           {
             "name": "Demonology",
@@ -61,7 +61,7 @@
         {
           "name": "First Aid",
           "kind": "secondary",
-          "skill": 102,
+          "skill": 103,
           "max": 150,
           "tier": "First Aid"
         }
@@ -111,8 +111,8 @@
         },
         {
           "slot": "Wrist",
-          "id": 271740,
-          "name": "Knife-Polishing Rag",
+          "id": 279883,
+          "name": "Mutinous Cuffs",
           "quality": "UNCOMMON"
         },
         {
@@ -153,8 +153,8 @@
         },
         {
           "slot": "Main Hand",
-          "id": 6505,
-          "name": "Crescent Staff",
+          "id": 274606,
+          "name": "Bloodspine Staff",
           "quality": "RARE"
         },
         {
@@ -170,7 +170,7 @@
       "name": "Bone Mender",
       "slug": "bone-mender",
       "ok": true,
-      "level": 38,
+      "level": 40,
       "race": "Undead",
       "class": "Priest",
       "faction": "Horde",
@@ -179,17 +179,17 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797025451000,
+      "last_login": 1797069576000,
       "spec": {
         "active": "Shadow Magic",
         "trees": [
           {
             "name": "Discipline",
-            "points": 2
+            "points": 3
           },
           {
             "name": "Shadow Magic",
-            "points": 32
+            "points": 33
           }
         ]
       },
@@ -204,7 +204,7 @@
         {
           "name": "Herbalism",
           "kind": "primary",
-          "skill": 180,
+          "skill": 183,
           "max": 225,
           "tier": "Herbalism"
         },
@@ -225,7 +225,7 @@
         {
           "name": "First Aid",
           "kind": "secondary",
-          "skill": 1,
+          "skill": 4,
           "max": 75,
           "tier": "First Aid"
         }
@@ -281,8 +281,8 @@
         },
         {
           "slot": "Wrist",
-          "id": 271740,
-          "name": "Knife-Polishing Rag",
+          "id": 279883,
+          "name": "Mutinous Cuffs",
           "quality": "UNCOMMON"
         },
         {
@@ -323,8 +323,8 @@
         },
         {
           "slot": "Main Hand",
-          "id": 6689,
-          "name": "Wind Spirit Staff",
+          "id": 274606,
+          "name": "Bloodspine Staff",
           "quality": "RARE"
         },
         {
@@ -349,7 +349,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796963006000,
+      "last_login": 1797044399000,
       "spec": {
         "active": "Beast Mastery",
         "trees": [
@@ -367,7 +367,7 @@
         {
           "name": "Leatherworking",
           "kind": "primary",
-          "skill": 251,
+          "skill": 252,
           "max": 300,
           "tier": "Leatherworking"
         },
@@ -525,7 +525,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796927224000,
+      "last_login": 1797068637000,
       "spec": {
         "active": "Feral Combat",
         "trees": [
