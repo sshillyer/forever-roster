@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-12T14:53:17.256Z",
+  "updated_at": "2026-12-13T05:59:34.495Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -15,7 +15,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797069766000,
+      "last_login": 1797103134000,
       "spec": {
         "active": "Demonology",
         "trees": [
@@ -179,17 +179,17 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797069576000,
+      "last_login": 1797103138000,
       "spec": {
-        "active": "Shadow Magic",
+        "active": "Discipline",
         "trees": [
           {
             "name": "Discipline",
-            "points": 3
+            "points": 21
           },
           {
-            "name": "Shadow Magic",
-            "points": 33
+            "name": "Holy",
+            "points": 15
           }
         ]
       },
@@ -340,7 +340,7 @@
       "name": "Kaelor Highwind",
       "slug": "kaelor-highwind",
       "ok": true,
-      "level": 55,
+      "level": 56,
       "race": "Windshaper Skyborne",
       "class": "Hunter",
       "faction": "Horde",
@@ -349,7 +349,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797044399000,
+      "last_login": 1797133721000,
       "spec": {
         "active": "Beast Mastery",
         "trees": [
@@ -359,7 +359,7 @@
           },
           {
             "name": "Marksmanship",
-            "points": 15
+            "points": 16
           }
         ]
       },
@@ -367,7 +367,7 @@
         {
           "name": "Leatherworking",
           "kind": "primary",
-          "skill": 252,
+          "skill": 253,
           "max": 300,
           "tier": "Leatherworking"
         },
@@ -395,7 +395,7 @@
         {
           "name": "First Aid",
           "kind": "secondary",
-          "skill": 266,
+          "skill": 277,
           "max": 300,
           "tier": "First Aid"
         }
@@ -516,7 +516,7 @@
       "name": "Vaelor Highwind",
       "slug": "vaelor-highwind",
       "ok": true,
-      "level": 54,
+      "level": 55,
       "race": "Windshaper Skyborne",
       "class": "Druid",
       "faction": "Horde",
@@ -525,7 +525,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797068637000,
+      "last_login": 1797133722000,
       "spec": {
         "active": "Feral Combat",
         "trees": [
@@ -539,7 +539,7 @@
           },
           {
             "name": "Restoration",
-            "points": 9
+            "points": 10
           }
         ]
       },
@@ -554,7 +554,7 @@
         {
           "name": "Herbalism",
           "kind": "primary",
-          "skill": 177,
+          "skill": 178,
           "max": 225,
           "tier": "Herbalism"
         },
@@ -1206,7 +1206,7 @@
       "guild": null,
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796770344000,
+      "last_login": 1797136158000,
       "spec": {
         "active": "Protection",
         "trees": [
@@ -1220,7 +1220,7 @@
         {
           "name": "Mining",
           "kind": "primary",
-          "skill": 69,
+          "skill": 70,
           "max": 150,
           "tier": "Mining"
         },
@@ -1347,7 +1347,7 @@
       "guild": null,
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796778211000,
+      "last_login": 1797136160000,
       "spec": {
         "active": "Enhancement",
         "trees": [
@@ -1425,8 +1425,8 @@
         },
         {
           "slot": "Hands",
-          "id": 6554,
-          "name": "Bard's Gloves of Strength",
+          "id": 3314,
+          "name": "Ceremonial Leather Gloves",
           "quality": "UNCOMMON"
         },
         {
