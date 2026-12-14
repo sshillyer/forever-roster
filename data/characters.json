@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-13T21:50:22.538Z",
+  "updated_at": "2026-12-14T14:22:33.118Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -340,7 +340,7 @@
       "name": "Kaelor Highwind",
       "slug": "kaelor-highwind",
       "ok": true,
-      "level": 56,
+      "level": 58,
       "race": "Windshaper Skyborne",
       "class": "Hunter",
       "faction": "Horde",
@@ -349,7 +349,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797193859000,
+      "last_login": 1797236169000,
       "spec": {
         "active": "Beast Mastery",
         "trees": [
@@ -359,7 +359,7 @@
           },
           {
             "name": "Marksmanship",
-            "points": 16
+            "points": 18
           }
         ]
       },
@@ -395,7 +395,7 @@
         {
           "name": "First Aid",
           "kind": "secondary",
-          "skill": 277,
+          "skill": 290,
           "max": 300,
           "tier": "First Aid"
         }
@@ -499,9 +499,9 @@
         },
         {
           "slot": "Ranged",
-          "id": 17753,
-          "name": "Verdant Keeper's Aim",
-          "quality": "RARE"
+          "id": 275441,
+          "name": "Cremation Longbow",
+          "quality": "UNCOMMON"
         },
         {
           "slot": "Ammo",
@@ -516,7 +516,7 @@
       "name": "Vaelor Highwind",
       "slug": "vaelor-highwind",
       "ok": true,
-      "level": 56,
+      "level": 58,
       "race": "Windshaper Skyborne",
       "class": "Druid",
       "faction": "Horde",
@@ -525,7 +525,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797193861000,
+      "last_login": 1797236156000,
       "spec": {
         "active": "Feral Combat",
         "trees": [
