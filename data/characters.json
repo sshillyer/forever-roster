@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-14T14:22:33.118Z",
+  "updated_at": "2026-12-15T12:04:22.622Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -340,7 +340,7 @@
       "name": "Kaelor Highwind",
       "slug": "kaelor-highwind",
       "ok": true,
-      "level": 58,
+      "level": 59,
       "race": "Windshaper Skyborne",
       "class": "Hunter",
       "faction": "Horde",
@@ -349,7 +349,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797236169000,
+      "last_login": 1797321262000,
       "spec": {
         "active": "Beast Mastery",
         "trees": [
@@ -359,7 +359,7 @@
           },
           {
             "name": "Marksmanship",
-            "points": 18
+            "points": 19
           }
         ]
       },
@@ -367,7 +367,7 @@
         {
           "name": "Leatherworking",
           "kind": "primary",
-          "skill": 253,
+          "skill": 254,
           "max": 300,
           "tier": "Leatherworking"
         },
@@ -520,12 +520,12 @@
       "race": "Windshaper Skyborne",
       "class": "Druid",
       "faction": "Horde",
-      "gender": "Female",
+      "gender": "Male",
       "ruleset": "Normal",
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797236156000,
+      "last_login": 1797322621000,
       "spec": {
         "active": "Feral Combat",
         "trees": [
@@ -539,7 +539,7 @@
           },
           {
             "name": "Restoration",
-            "points": 10
+            "points": 8
           }
         ]
       },
@@ -547,15 +547,15 @@
         {
           "name": "Mining",
           "kind": "primary",
-          "skill": 171,
-          "max": 225,
+          "skill": 246,
+          "max": 300,
           "tier": "Mining"
         },
         {
           "name": "Herbalism",
           "kind": "primary",
-          "skill": 178,
-          "max": 225,
+          "skill": 287,
+          "max": 300,
           "tier": "Herbalism"
         },
         {
@@ -606,20 +606,20 @@
         },
         {
           "slot": "Waist",
-          "id": 15161,
-          "name": "Imposing Belt of the Champion",
+          "id": 17778,
+          "name": "Sagebrush Girdle",
           "quality": "UNCOMMON"
         },
         {
           "slot": "Legs",
-          "id": 270115,
-          "name": "Leggings of Freedom and Sorrow",
+          "id": 276746,
+          "name": "Defias Enforcer's Legguards",
           "quality": "RARE"
         },
         {
           "slot": "Feet",
-          "id": 10801,
-          "name": "Slitherscale Boots",
+          "id": 287021,
+          "name": "Defias Enforcer's Prowlers",
           "quality": "RARE"
         },
         {
@@ -648,8 +648,8 @@
         },
         {
           "slot": "Trinket 1",
-          "id": 10455,
-          "name": "Chained Essence of Eranikus",
+          "id": 276337,
+          "name": "Thaelemaches' Talisman",
           "quality": "UNCOMMON"
         },
         {
@@ -666,8 +666,8 @@
         },
         {
           "slot": "Main Hand",
-          "id": 276732,
-          "name": "Alcaz Willcrusher",
+          "id": 281588,
+          "name": "Nature's Cull",
           "quality": "RARE"
         }
       ],
