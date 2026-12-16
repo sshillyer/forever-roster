@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-16T05:59:24.523Z",
+  "updated_at": "2026-12-16T17:21:22.651Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -15,7 +15,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797103134000,
+      "last_login": 1797406082000,
       "spec": {
         "active": "Demonology",
         "trees": [
@@ -340,7 +340,7 @@
       "name": "Kaelor Highwind",
       "slug": "kaelor-highwind",
       "ok": true,
-      "level": 59,
+      "level": 60,
       "race": "Windshaper Skyborne",
       "class": "Hunter",
       "faction": "Horde",
@@ -349,7 +349,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797371002000,
+      "last_login": 1797413067000,
       "spec": {
         "active": "Beast Mastery",
         "trees": [
@@ -359,7 +359,7 @@
           },
           {
             "name": "Marksmanship",
-            "points": 19
+            "points": 20
           }
         ]
       },
@@ -415,8 +415,8 @@
         },
         {
           "slot": "Shoulders",
-          "id": 274996,
-          "name": "Resistance Breaker Spaulder",
+          "id": 275737,
+          "name": "Hermit's Pauldron",
           "quality": "RARE"
         },
         {
@@ -499,9 +499,9 @@
         },
         {
           "slot": "Ranged",
-          "id": 275441,
-          "name": "Cremation Longbow",
-          "quality": "UNCOMMON"
+          "id": 17753,
+          "name": "Verdant Keeper's Aim",
+          "quality": "RARE"
         },
         {
           "slot": "Ammo",
@@ -516,7 +516,7 @@
       "name": "Vaelor Highwind",
       "slug": "vaelor-highwind",
       "ok": true,
-      "level": 58,
+      "level": 59,
       "race": "Windshaper Skyborne",
       "class": "Druid",
       "faction": "Horde",
@@ -525,7 +525,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797390489000,
+      "last_login": 1797413426000,
       "spec": {
         "active": "Feral Combat",
         "trees": [
@@ -539,7 +539,7 @@
           },
           {
             "name": "Restoration",
-            "points": 8
+            "points": 9
           }
         ]
       },
@@ -547,7 +547,7 @@
         {
           "name": "Mining",
           "kind": "primary",
-          "skill": 279,
+          "skill": 281,
           "max": 300,
           "tier": "Mining"
         },
@@ -582,9 +582,9 @@
         },
         {
           "slot": "Neck",
-          "id": 12030,
-          "name": "Jet Chain of the Bandit",
-          "quality": "UNCOMMON"
+          "id": 275736,
+          "name": "Horn of Ve'han",
+          "quality": "RARE"
         },
         {
           "slot": "Shoulders",
@@ -606,27 +606,27 @@
         },
         {
           "slot": "Waist",
-          "id": 17778,
-          "name": "Sagebrush Girdle",
+          "id": 15161,
+          "name": "Imposing Belt of the Champion",
           "quality": "UNCOMMON"
         },
         {
           "slot": "Legs",
-          "id": 276746,
-          "name": "Defias Enforcer's Legguards",
+          "id": 270115,
+          "name": "Leggings of Freedom and Sorrow",
           "quality": "RARE"
         },
         {
           "slot": "Feet",
-          "id": 287021,
-          "name": "Defias Enforcer's Prowlers",
+          "id": 10801,
+          "name": "Slitherscale Boots",
           "quality": "RARE"
         },
         {
           "slot": "Wrist",
-          "id": 272186,
-          "name": "Overgrown Cuffs",
-          "quality": "RARE"
+          "id": 277222,
+          "name": "War Painted Cuffs",
+          "quality": "UNCOMMON"
         },
         {
           "slot": "Hands",
@@ -920,7 +920,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796973957000,
+      "last_login": 1797406453000,
       "spec": {
         "active": "Retribution",
         "trees": [
