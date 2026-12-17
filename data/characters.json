@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-17T06:08:29.547Z",
+  "updated_at": "2026-12-17T13:19:40.811Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -344,12 +344,12 @@
       "race": "Windshaper Skyborne",
       "class": "Hunter",
       "faction": "Horde",
-      "gender": "Female",
+      "gender": "Male",
       "ruleset": "Normal",
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797485219000,
+      "last_login": 1797498434000,
       "spec": {
         "active": "Beast Mastery",
         "trees": [
@@ -403,8 +403,8 @@
       "equipment": [
         {
           "slot": "Head",
-          "id": 11124,
-          "name": "Helm of Exile",
+          "id": 287011,
+          "name": "Guise of Battle",
           "quality": "RARE"
         },
         {
@@ -451,8 +451,8 @@
         },
         {
           "slot": "Wrist",
-          "id": 16681,
-          "name": "Beaststalker's Bindings",
+          "id": 226885,
+          "name": "Beastmaster's Bindings",
           "quality": "RARE"
         },
         {
@@ -475,9 +475,9 @@
         },
         {
           "slot": "Trinket 1",
-          "id": 260308,
-          "name": "Hyjal Postal Clasp",
-          "quality": "UNCOMMON"
+          "id": 19992,
+          "name": "Devilsaur Tooth",
+          "quality": "RARE"
         },
         {
           "slot": "Trinket 2",
@@ -487,15 +487,15 @@
         },
         {
           "slot": "Back",
-          "id": 274035,
-          "name": "Staghide Drape",
+          "id": 15804,
+          "name": "Cerise Drape",
           "quality": "UNCOMMON"
         },
         {
           "slot": "Main Hand",
-          "id": 20083,
-          "name": "Hunting Spear",
-          "quality": "RARE"
+          "id": 275701,
+          "name": "Copper Plated Pipe",
+          "quality": "UNCOMMON"
         },
         {
           "slot": "Ranged",
@@ -525,7 +525,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797484234000,
+      "last_login": 1797498430000,
       "spec": {
         "active": "Feral Combat",
         "trees": [
