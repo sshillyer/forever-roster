@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-16T17:21:22.651Z",
+  "updated_at": "2026-12-17T00:15:15.049Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -344,12 +344,12 @@
       "race": "Windshaper Skyborne",
       "class": "Hunter",
       "faction": "Horde",
-      "gender": "Male",
+      "gender": "Female",
       "ruleset": "Normal",
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797413067000,
+      "last_login": 1797453963000,
       "spec": {
         "active": "Beast Mastery",
         "trees": [
@@ -525,7 +525,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797413426000,
+      "last_login": 1797453966000,
       "spec": {
         "active": "Feral Combat",
         "trees": [
@@ -547,7 +547,7 @@
         {
           "name": "Mining",
           "kind": "primary",
-          "skill": 281,
+          "skill": 282,
           "max": 300,
           "tier": "Mining"
         },
