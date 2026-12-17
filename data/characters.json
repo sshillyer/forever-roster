@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-17T00:15:15.049Z",
+  "updated_at": "2026-12-17T06:08:29.547Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -349,7 +349,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797453963000,
+      "last_login": 1797485219000,
       "spec": {
         "active": "Beast Mastery",
         "trees": [
@@ -367,7 +367,7 @@
         {
           "name": "Leatherworking",
           "kind": "primary",
-          "skill": 255,
+          "skill": 256,
           "max": 300,
           "tier": "Leatherworking"
         },
@@ -433,14 +433,14 @@
         },
         {
           "slot": "Waist",
-          "id": 252521,
-          "name": "Stalker's Leather Belt",
+          "id": 16680,
+          "name": "Beaststalker's Belt",
           "quality": "RARE"
         },
         {
           "slot": "Legs",
-          "id": 17754,
-          "name": "Infernal Trickster Leggings",
+          "id": 15062,
+          "name": "Devilsaur Leggings",
           "quality": "RARE"
         },
         {
@@ -451,15 +451,15 @@
         },
         {
           "slot": "Wrist",
-          "id": 272186,
-          "name": "Overgrown Cuffs",
+          "id": 16681,
+          "name": "Beaststalker's Bindings",
           "quality": "RARE"
         },
         {
           "slot": "Hands",
-          "id": 11918,
-          "name": "Grotslab Gloves",
-          "quality": "UNCOMMON"
+          "id": 15063,
+          "name": "Devilsaur Gauntlets",
+          "quality": "RARE"
         },
         {
           "slot": "Ring 1",
@@ -499,8 +499,8 @@
         },
         {
           "slot": "Ranged",
-          "id": 17753,
-          "name": "Verdant Keeper's Aim",
+          "id": 13040,
+          "name": "Heartseeking Crossbow",
           "quality": "RARE"
         },
         {
@@ -516,7 +516,7 @@
       "name": "Vaelor Highwind",
       "slug": "vaelor-highwind",
       "ok": true,
-      "level": 59,
+      "level": 60,
       "race": "Windshaper Skyborne",
       "class": "Druid",
       "faction": "Horde",
@@ -525,7 +525,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797453966000,
+      "last_login": 1797484234000,
       "spec": {
         "active": "Feral Combat",
         "trees": [
@@ -539,7 +539,7 @@
           },
           {
             "name": "Restoration",
-            "points": 9
+            "points": 10
           }
         ]
       },
