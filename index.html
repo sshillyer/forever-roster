@@ -250,7 +250,7 @@ const DUOS = [
         'Hillsbrad herbs (Bruiseweed, Wild Steelbloom, Stranglekelp) carry Alchemy past 120, starting with Lesser Mana Potion.',
         'Spare herbs: 76 Silverleaf and 16 Swiftthistle have no trainer recipe that still gives points. Sell them or keep them for later.'
       ] } },
-  { a: { race: 'Skyborne', cls: 'Hunter', name: 'Kaelor Highwind', p1: 'Skinning', p2: 'Leatherworking', lvl: 36,
+  { a: { race: 'Skyborne', cls: 'Hunter', name: 'Kaelor Highwind', p1: 'Skinning', p2: 'Leatherworking', lvl: 60,
       skills: [ { n: 'Leatherworking', at: 195, cap: 225, next: 'Thick Leather is the bottleneck. Skin it while leveling, sell the surplus toward the mount, and keep what 225 needs.' } ] },
     b: { race: 'Skyborne', cls: 'Druid', name: 'Vaelor Highwind', p1: 'Herbalism', p2: 'Mining', lvl: 36 } },
   { a: { race: 'Tauren', cls: 'Warrior', name: 'Kruul Ironhide', p1: 'Mining', p2: 'Engineering', lvl: 21 },
@@ -805,6 +805,72 @@ function viewAddons() {
   </section>`;
 }
 
+
+/* ===================== BIS GEAR PLAN ===================== */
+// Per-character gear checklists. Ticks are kept in this browser.
+const GEAR = {
+  'Kaelor Highwind': {
+    title: 'Level 60 Beast Mastery BiS plan',
+    sub: 'Guaranteed upgrades first, luck last. Based on the Wowhead Forever BM BiS guide. Keep 8% hit.',
+    src: 'https://www.wowhead.com/forever/guide/classes/hunter/beast-mastery/bis-gear',
+    have: ['Devilsaur Leggings', 'Devilsaur Gauntlets', 'Beaststalker\'s Bindings', 'Beaststalker\'s Belt', 'Heartseeking Crossbow'],
+    steps: [
+      { h: '1. Right now: gold and a city trip', items: [
+        { id: 'g-bind', slot: 'Wrist', i: 'Beastmaster\'s Bindings', t: 'Quest "An Earnest Proposition" (Mokvar, Orgrimmar): 15 Silithus Venom Samples + 20g + Beaststalker\'s Bindings. Enchant after the upgrade.' },
+        { id: 'g-boot', slot: 'Feet', i: 'Mongoose Boots', t: 'About 37g on the AH. The only no-luck boots. Beastmaster\'s Treads is the real BiS but needs T0.5 drops.' }
+      ] },
+      { h: '2. Quest runs', items: [
+        { id: 'g-seal', slot: 'Trinket', i: 'Royal Seal of Eldre\'Thalas', t: 'Turn in "The Greatest Race of Hunters" to Lorekeeper Mykos in the Dire Maul library. Placeholder until Blackhand\'s Breadth.' },
+        { id: 'g-helm', slot: 'Head', i: 'Backwood Helm', t: '"The Treasure of the Shen\'dralar": chest under the library stairway in DM West. Same trip as the Seal. Soloable with the Crescent Key and Feign Death.' },
+        { id: 'g-bh', slot: 'Trinket', i: 'Blackhand\'s Breadth', t: 'Chain: Warlord\'s Command (LBRS) → Eitrigg\'s Wisdom → talk to Eitrigg, then "For The Horde!" from Thrall: kill Rend in UBRS. Group needed. LBRS also has Urok (Marksman\'s Girdle) and Wyrmthalak (Heart of Wyrmthalak).' },
+        { id: 'g-tri', slot: 'Two-hand', i: 'Beastslayer\'s Trident', t: '"The Dark Crystal": Drained Crystal Fragment on the floor by the Achromatic Crystal, Tar Pits of Shaper\'s Terrace. Herb-sized.' },
+        { id: 'g-ford', slot: 'Neck', i: 'Mark of Fordring', t: 'Finish "In Dreams" in Western Plaguelands: last kill quest, then Redemption and the rest of the chain. BiS neck, no drops.' },
+        { id: 'g-av', slot: 'Ranged', i: 'Bloodseeker', t: 'Pick up "The Battle for Alterac" first, then win one AV for "Hero of the Frostwolf". BiS for AoE.' },
+        { id: 'g-eagle', slot: 'Ring', i: 'Eagle\'s Head Signet', t: 'Optional. Timbermaw chain from Gatekeeper Rageroar (Azshara), starts with "The Legashi Threat". Neutral is enough. Ends with Varrox Bleakhoof in Blackmaw Hold.' }
+      ] },
+      { h: '3. Undermine Reals at Pix Xizzix (Booty Bay)', note: 'Bosses drop Reals once per day each. Best: Scholomance, Shaper\'s Terrace, Live Strat (about 11/hr). Cap is 165, so spend as you go.', items: [
+        { id: 'g-cut', slot: 'Ring', i: 'Cutthroat\'s Signet', t: '75 Reals. BiS ring.' },
+        { id: 'g-ranger', slot: 'Waist', i: 'Ranger\'s Belt', t: '100 Reals. Skip if Marksman\'s Girdle drops first.' },
+        { id: 'g-cloak', slot: 'Back', i: 'Reals cloak', t: '75 Reals. Check tooltips for the one with Agility (Howler\'s Furs, Stalwart Cloak, Drape of Recovery, Arcanoweave Cloak). Shifting Cloak (200g) only if gold piles up.' }
+      ] },
+      { h: '4. Reputation grinds', items: [
+        { id: 'g-dsp', slot: 'Shoulders', i: 'Darkspear Epaulets', t: 'Darkspear Raiders Exalted (Darkspear Islands BG). Creeg Bothunk, Merchant Coast, Barrens. BiS.' },
+        { id: 'g-julio', slot: 'Ring', i: 'Don Julio\'s Band', t: 'Frostwolf Clan Exalted. Overlaps with the AV win above. A guaranteed alternative to farming Blackstone Ring.' }
+      ] },
+      { h: '5. Gold or luck', items: [
+        { id: 'g-dawn', slot: 'Chest', i: 'Dawn Armor', t: 'BiS chest, Leatherworking craft. Buy or have it made. Beastmaster\'s Tunic needs both the T0.5 cap and tunic to drop.' },
+        { id: 'g-girdle', slot: 'Waist', i: 'Marksman\'s Girdle', t: 'Drop: Urok Doomhowl (LBRS).' },
+        { id: 'g-heart', slot: 'Trinket', i: 'Heart of Wyrmthalak', t: 'Drop: Overlord Wyrmthalak (LBRS).' },
+        { id: 'g-stone', slot: 'Ring', i: 'Blackstone Ring', t: 'Drop: Princess Theradras (Maraudon), if soloable.' },
+        { id: 'g-t05', slot: 'Various', i: 'Beaststalker\'s Gloves, Cap, Tunic, Boots', t: 'T0.5 drops. Gloves + Belt → "Just Compensation"; Cap + Tunic → "Saving the Best for Last". Keep any that drop.' }
+      ] }
+    ]
+  }
+};
+const GEAR_KEY = 'mcl-gear';
+let gearDone = {};
+try { gearDone = JSON.parse(localStorage.getItem(GEAR_KEY) || '{}') || {}; } catch (e) { gearDone = {}; }
+const whLink = n => `<a href="https://www.wowhead.com/forever/search?q=${encodeURIComponent(n)}" target="_blank" rel="noopener">${esc(n)}</a>`;
+function gearSection(c) {
+  const g = GEAR[label(c)]; if (!g) return '';
+  const all = g.steps.flatMap(s => s.items); const d = all.filter(x => gearDone[x.id]).length;
+  return `<section class="stack today">
+    <div class="vhead"><h2>${esc(g.title)}</h2><p class="sub" data-gear-count>${d} of ${all.length} done</p></div>
+    <p class="sub">${esc(g.sub)} <a href="${g.src}" target="_blank" rel="noopener">Wowhead guide ↗</a></p>
+    <p class="note">Already have: ${g.have.map(esc).join(', ')}.</p>
+    ${g.steps.map(s => `<h3 style="margin:16px 0 6px">${esc(s.h)}</h3>${s.note ? `<p class="sub">${esc(s.note)}</p>` : ''}
+    <div class="tdlist">${s.items.map(x => `<label class="tdi${gearDone[x.id] ? ' done' : ''}"><input type="checkbox" data-gear="${esc(x.id)}"${gearDone[x.id] ? ' checked' : ''}><span><b>${esc(x.slot)}:</b> ${whLink(x.i)}. ${esc(x.t)}</span></label>`).join('')}</div>`).join('')}
+  </section>`;
+}
+document.addEventListener('change', e => {
+  const id = e.target.dataset && e.target.dataset.gear; if (!id) return;
+  if (e.target.checked) gearDone[id] = true; else delete gearDone[id];
+  try { localStorage.setItem(GEAR_KEY, JSON.stringify(gearDone)); } catch (err) {}
+  e.target.closest('label').classList.toggle('done', e.target.checked);
+  const sec = e.target.closest('section'); const boxes = sec.querySelectorAll('input[data-gear]');
+  sec.querySelector('[data-gear-count]').textContent = `${[...boxes].filter(b => b.checked).length} of ${boxes.length} done`;
+});
+
 function viewChar(c) {
   const color = c.cls ? `var(--c-${c.cls.toLowerCase()})` : 'var(--fg)';
   const m = MACROS[c.cls];
@@ -842,6 +908,7 @@ function viewChar(c) {
   ${c.note ? `<p class="note" style="margin:-12px 0 24px">${esc(c.note)}</p>` : ''}
   ${liveSection(c)}
   ${todayChar(c)}
+  ${gearSection(c)}
   ${c.skills ? `<section class="stack">
     <h2>Profession notes</h2>${c.live ? '<p class="sub">Hand-entered. Live skill levels are in the Armory section above.</p>' : ''}
     <div class="skills">${c.skills.map(k => `<div class="skill"><div><b>${PROFS[k.n] ? profLink(k.n, c, k.at) : esc(k.n)}</b><span class="num">${k.at} / ${k.cap}</span><div class="bar"><span style="width:${Math.min(100, Math.round(100 * k.at / k.cap))}%"></span></div></div><p>${esc(k.next)}</p></div>`).join('')}</div>
