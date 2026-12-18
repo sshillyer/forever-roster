@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-18T09:46:20.935Z",
+  "updated_at": "2026-12-18T17:44:57.477Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -349,7 +349,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797585809000,
+      "last_login": 1797587657000,
       "spec": {
         "active": "Survival",
         "trees": [
@@ -367,7 +367,7 @@
         {
           "name": "Leatherworking",
           "kind": "primary",
-          "skill": 256,
+          "skill": 257,
           "max": 300,
           "tier": "Leatherworking"
         },
