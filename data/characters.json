@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-18T00:43:11.326Z",
+  "updated_at": "2026-12-18T09:46:20.935Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -349,17 +349,17 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797554082000,
+      "last_login": 1797585809000,
       "spec": {
-        "active": "Beast Mastery",
+        "active": "Survival",
         "trees": [
-          {
-            "name": "Beast Mastery",
-            "points": 31
-          },
           {
             "name": "Marksmanship",
             "points": 20
+          },
+          {
+            "name": "Survival",
+            "points": 31
           }
         ]
       },
@@ -469,8 +469,8 @@
         },
         {
           "slot": "Ring 2",
-          "id": 275044,
-          "name": "Bloodsport Band",
+          "id": 280015,
+          "name": "Venomvessel Ring",
           "quality": "RARE"
         },
         {
@@ -493,20 +493,20 @@
         },
         {
           "slot": "Main Hand",
-          "id": 275701,
-          "name": "Copper Plated Pipe",
-          "quality": "UNCOMMON"
+          "id": 279910,
+          "name": "Beastslayer's Trident",
+          "quality": "RARE"
         },
         {
           "slot": "Ranged",
-          "id": 13040,
-          "name": "Heartseeking Crossbow",
+          "id": 280020,
+          "name": "Deep Jungle Rifle",
           "quality": "RARE"
         },
         {
           "slot": "Ammo",
-          "id": 11285,
-          "name": "Jagged Arrow",
+          "id": 11284,
+          "name": "Accurate Slugs",
           "quality": "COMMON"
         }
       ],
@@ -525,7 +525,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797554084000,
+      "last_login": 1797585148000,
       "spec": {
         "active": "Feral Combat",
         "trees": [
