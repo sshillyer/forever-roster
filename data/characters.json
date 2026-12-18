@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-17T13:19:40.811Z",
+  "updated_at": "2026-12-18T00:43:11.326Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -349,7 +349,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797498434000,
+      "last_login": 1797554082000,
       "spec": {
         "active": "Beast Mastery",
         "trees": [
@@ -415,8 +415,8 @@
         },
         {
           "slot": "Shoulders",
-          "id": 275737,
-          "name": "Hermit's Pauldron",
+          "id": 18742,
+          "name": "Stratholme Militia Shoulderguard",
           "quality": "RARE"
         },
         {
@@ -525,7 +525,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797498430000,
+      "last_login": 1797554084000,
       "spec": {
         "active": "Feral Combat",
         "trees": [
@@ -547,7 +547,7 @@
         {
           "name": "Mining",
           "kind": "primary",
-          "skill": 282,
+          "skill": 284,
           "max": 300,
           "tier": "Mining"
         },
@@ -1197,7 +1197,7 @@
       "name": "Kruul Ironhide",
       "slug": "kruul-ironhide",
       "ok": true,
-      "level": 21,
+      "level": 22,
       "race": "Tauren",
       "class": "Warrior",
       "faction": "Horde",
@@ -1206,13 +1206,13 @@
       "guild": null,
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797136158000,
+      "last_login": 1797547870000,
       "spec": {
         "active": "Protection",
         "trees": [
           {
             "name": "Protection",
-            "points": 17
+            "points": 18
           }
         ]
       },
@@ -1220,7 +1220,7 @@
         {
           "name": "Mining",
           "kind": "primary",
-          "skill": 70,
+          "skill": 71,
           "max": 150,
           "tier": "Mining"
         },
@@ -1330,6 +1330,12 @@
           "id": 5346,
           "name": "Orcish Battle Bow",
           "quality": "UNCOMMON"
+        },
+        {
+          "slot": "Ammo",
+          "id": 2512,
+          "name": "Rough Arrow",
+          "quality": "COMMON"
         }
       ],
       "avatar": "https://render.worldofwarcraft.com/forever-us/character/6923/146/90859922-avatar.jpg"
@@ -1338,7 +1344,7 @@
       "name": "Kynd Stormhide",
       "slug": "kynd-stormhide",
       "ok": true,
-      "level": 21,
+      "level": 22,
       "race": "Tauren",
       "class": "Shaman",
       "faction": "Horde",
@@ -1347,13 +1353,13 @@
       "guild": null,
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797136160000,
+      "last_login": 1797547868000,
       "spec": {
         "active": "Enhancement",
         "trees": [
           {
             "name": "Enhancement",
-            "points": 17
+            "points": 18
           }
         ]
       },
@@ -1368,7 +1374,7 @@
         {
           "name": "Skinning",
           "kind": "primary",
-          "skill": 92,
+          "skill": 93,
           "max": 150,
           "tier": "Skinning"
         },
