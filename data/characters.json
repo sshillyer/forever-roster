@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-19T05:23:22.781Z",
+  "updated_at": "2026-12-19T12:24:33.311Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -349,17 +349,17 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797587657000,
+      "last_login": 1797670062000,
       "spec": {
-        "active": "Survival",
+        "active": "Beast Mastery",
         "trees": [
+          {
+            "name": "Beast Mastery",
+            "points": 31
+          },
           {
             "name": "Marksmanship",
             "points": 20
-          },
-          {
-            "name": "Survival",
-            "points": 31
           }
         ]
       },
@@ -403,8 +403,8 @@
       "equipment": [
         {
           "slot": "Head",
-          "id": 287011,
-          "name": "Guise of Battle",
+          "id": 18421,
+          "name": "Backwood Helm",
           "quality": "RARE"
         },
         {
@@ -475,8 +475,8 @@
         },
         {
           "slot": "Trinket 1",
-          "id": 19992,
-          "name": "Devilsaur Tooth",
+          "id": 18473,
+          "name": "Royal Seal of Eldre'Thalas",
           "quality": "RARE"
         },
         {
@@ -803,7 +803,7 @@
       "guild": null,
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1795556032000,
+      "last_login": 1797660078000,
       "spec": {
         "active": "Enhancement",
         "trees": [
@@ -905,13 +905,13 @@
           "quality": "UNCOMMON"
         }
       ],
-      "avatar": "https://render.worldofwarcraft.com/forever-us/character/27/5387035-avatar.jpg"
+      "avatar": "https://render.worldofwarcraft.com/forever-us/character/6925/27/5387035-avatar.jpg"
     },
     {
       "name": "Dread Reckoning",
       "slug": "dread-reckoning",
       "ok": true,
-      "level": 22,
+      "level": 23,
       "race": "Undead",
       "class": "Paladin",
       "faction": "Horde",
@@ -920,13 +920,13 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797406453000,
+      "last_login": 1797679042000,
       "spec": {
         "active": "Retribution",
         "trees": [
           {
             "name": "Retribution",
-            "points": 18
+            "points": 19
           }
         ]
       },
@@ -1016,9 +1016,15 @@
           "quality": "UNCOMMON"
         },
         {
+          "slot": "Ring 2",
+          "id": 5351,
+          "name": "Bounty Hunter's Ring",
+          "quality": "UNCOMMON"
+        },
+        {
           "slot": "Back",
-          "id": 15333,
-          "name": "Wrangler's Cloak of the Gorilla",
+          "id": 14752,
+          "name": "Slayer's Cape",
           "quality": "UNCOMMON"
         },
         {
@@ -1034,7 +1040,7 @@
       "name": "Burnin Hell",
       "slug": "burnin-hell",
       "ok": true,
-      "level": 22,
+      "level": 23,
       "race": "Undead",
       "class": "Mage",
       "faction": "Horde",
@@ -1043,13 +1049,13 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1796973836000,
+      "last_login": 1797679045000,
       "spec": {
         "active": "Arcane",
         "trees": [
           {
             "name": "Arcane",
-            "points": 15
+            "points": 16
           },
           {
             "name": "Frost",
@@ -1061,14 +1067,14 @@
         {
           "name": "Skinning",
           "kind": "primary",
-          "skill": 130,
+          "skill": 132,
           "max": 225,
           "tier": "Skinning"
         },
         {
           "name": "Herbalism",
           "kind": "primary",
-          "skill": 36,
+          "skill": 37,
           "max": 75,
           "tier": "Herbalism"
         },
@@ -1090,8 +1096,8 @@
       "equipment": [
         {
           "slot": "Shoulders",
-          "id": 4314,
-          "name": "Double-Stitched Woolen Shoulders",
+          "id": 14182,
+          "name": "Watcher's Mantle of the Sorcerer",
           "quality": "UNCOMMON"
         },
         {
@@ -1102,20 +1108,20 @@
         },
         {
           "slot": "Chest",
-          "id": 5766,
-          "name": "Lesser Wizard's Robe",
-          "quality": "UNCOMMON"
+          "id": 286978,
+          "name": "Rotmender's Garb",
+          "quality": "RARE"
         },
         {
           "slot": "Waist",
-          "id": 14131,
-          "name": "Ritual Belt of the Sorcerer",
+          "id": 14194,
+          "name": "Raincaller Cord of the Elder",
           "quality": "UNCOMMON"
         },
         {
           "slot": "Legs",
-          "id": 4309,
-          "name": "Handstitched Linen Britches",
+          "id": 7046,
+          "name": "Azure Silk Pants",
           "quality": "UNCOMMON"
         },
         {
@@ -1140,6 +1146,12 @@
           "slot": "Ring 1",
           "id": 279867,
           "name": "Slain Baron's Signet",
+          "quality": "UNCOMMON"
+        },
+        {
+          "slot": "Ring 2",
+          "id": 5351,
+          "name": "Bounty Hunter's Ring",
           "quality": "UNCOMMON"
         },
         {
@@ -1197,7 +1209,7 @@
       "name": "Kruul Ironhide",
       "slug": "kruul-ironhide",
       "ok": true,
-      "level": 24,
+      "level": 25,
       "race": "Tauren",
       "class": "Warrior",
       "faction": "Horde",
@@ -1206,13 +1218,13 @@
       "guild": null,
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797649040000,
+      "last_login": 1797659835000,
       "spec": {
         "active": "Protection",
         "trees": [
           {
             "name": "Protection",
-            "points": 20
+            "points": 21
           }
         ]
       },
@@ -1220,7 +1232,7 @@
         {
           "name": "Mining",
           "kind": "primary",
-          "skill": 98,
+          "skill": 101,
           "max": 150,
           "tier": "Mining"
         },
@@ -1241,7 +1253,7 @@
         {
           "name": "First Aid",
           "kind": "secondary",
-          "skill": 80,
+          "skill": 101,
           "max": 150,
           "tier": "First Aid"
         }
@@ -1350,7 +1362,7 @@
       "name": "Kynd Stormhide",
       "slug": "kynd-stormhide",
       "ok": true,
-      "level": 24,
+      "level": 25,
       "race": "Tauren",
       "class": "Shaman",
       "faction": "Horde",
@@ -1359,13 +1371,13 @@
       "guild": null,
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797649042000,
+      "last_login": 1797659839000,
       "spec": {
         "active": "Enhancement",
         "trees": [
           {
             "name": "Enhancement",
-            "points": 20
+            "points": 21
           }
         ]
       },
@@ -1380,7 +1392,7 @@
         {
           "name": "Skinning",
           "kind": "primary",
-          "skill": 114,
+          "skill": 123,
           "max": 150,
           "tier": "Skinning"
         },
@@ -1402,8 +1414,8 @@
       "equipment": [
         {
           "slot": "Shoulders",
-          "id": 10657,
-          "name": "Talbar Mantle",
+          "id": 282717,
+          "name": "Durable Bearhide Pauldrons",
           "quality": "UNCOMMON"
         },
         {
@@ -1456,8 +1468,8 @@
         },
         {
           "slot": "Ring 2",
-          "id": 5351,
-          "name": "Bounty Hunter's Ring",
+          "id": 281673,
+          "name": "Loop of Sacrifice",
           "quality": "UNCOMMON"
         },
         {
