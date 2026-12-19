@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-18T17:44:57.477Z",
+  "updated_at": "2026-12-19T05:23:22.781Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -1197,7 +1197,7 @@
       "name": "Kruul Ironhide",
       "slug": "kruul-ironhide",
       "ok": true,
-      "level": 22,
+      "level": 24,
       "race": "Tauren",
       "class": "Warrior",
       "faction": "Horde",
@@ -1206,13 +1206,13 @@
       "guild": null,
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797547870000,
+      "last_login": 1797649040000,
       "spec": {
         "active": "Protection",
         "trees": [
           {
             "name": "Protection",
-            "points": 18
+            "points": 20
           }
         ]
       },
@@ -1220,7 +1220,7 @@
         {
           "name": "Mining",
           "kind": "primary",
-          "skill": 71,
+          "skill": 98,
           "max": 150,
           "tier": "Mining"
         },
@@ -1285,15 +1285,15 @@
         },
         {
           "slot": "Feet",
-          "id": 6350,
-          "name": "Rough Bronze Boots",
+          "id": 3482,
+          "name": "Silvered Bronze Boots",
           "quality": "UNCOMMON"
         },
         {
           "slot": "Wrist",
-          "id": 286981,
-          "name": "Death Bindings",
-          "quality": "RARE"
+          "id": 14750,
+          "name": "Slayer's Cuffs",
+          "quality": "UNCOMMON"
         },
         {
           "slot": "Hands",
@@ -1308,15 +1308,21 @@
           "quality": "UNCOMMON"
         },
         {
-          "slot": "Back",
-          "id": 5343,
-          "name": "Barkeeper's Cloak",
+          "slot": "Ring 2",
+          "id": 5351,
+          "name": "Bounty Hunter's Ring",
           "quality": "UNCOMMON"
         },
         {
+          "slot": "Back",
+          "id": 6629,
+          "name": "Sporid Cape",
+          "quality": "RARE"
+        },
+        {
           "slot": "Main Hand",
-          "id": 271218,
-          "name": "Vileblood Scimitar",
+          "id": 6504,
+          "name": "Wingblade",
           "quality": "RARE"
         },
         {
@@ -1344,7 +1350,7 @@
       "name": "Kynd Stormhide",
       "slug": "kynd-stormhide",
       "ok": true,
-      "level": 22,
+      "level": 24,
       "race": "Tauren",
       "class": "Shaman",
       "faction": "Horde",
@@ -1353,13 +1359,13 @@
       "guild": null,
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797547868000,
+      "last_login": 1797649042000,
       "spec": {
         "active": "Enhancement",
         "trees": [
           {
             "name": "Enhancement",
-            "points": 18
+            "points": 20
           }
         ]
       },
@@ -1374,7 +1380,7 @@
         {
           "name": "Skinning",
           "kind": "primary",
-          "skill": 93,
+          "skill": 114,
           "max": 150,
           "tier": "Skinning"
         },
@@ -1384,13 +1390,20 @@
           "skill": 1,
           "max": 75,
           "tier": "Cooking"
+        },
+        {
+          "name": "First Aid",
+          "kind": "secondary",
+          "skill": 1,
+          "max": 75,
+          "tier": "First Aid"
         }
       ],
       "equipment": [
         {
           "slot": "Shoulders",
-          "id": 4251,
-          "name": "Hillman's Shoulders",
+          "id": 10657,
+          "name": "Talbar Mantle",
           "quality": "UNCOMMON"
         },
         {
@@ -1407,38 +1420,44 @@
         },
         {
           "slot": "Waist",
-          "id": 6382,
-          "name": "Forest Leather Belt",
+          "id": 6398,
+          "name": "Emblazoned Belt",
           "quality": "UNCOMMON"
         },
         {
           "slot": "Legs",
-          "id": 5327,
-          "name": "Greasy Tinker's Pants",
+          "id": 6587,
+          "name": "Scouting Trousers of the Gorilla",
           "quality": "UNCOMMON"
         },
         {
           "slot": "Feet",
-          "id": 15111,
-          "name": "Rigid Moccasins of the Eagle",
+          "id": 252449,
+          "name": "Hillman's Leather Boots",
           "quality": "UNCOMMON"
         },
         {
           "slot": "Wrist",
-          "id": 15453,
-          "name": "Savannah Bracers",
+          "id": 9829,
+          "name": "Scaled Leather Bracers of the Boar",
           "quality": "UNCOMMON"
         },
         {
           "slot": "Hands",
-          "id": 3314,
-          "name": "Ceremonial Leather Gloves",
+          "id": 15125,
+          "name": "Robust Gloves of the Knight",
           "quality": "UNCOMMON"
         },
         {
           "slot": "Ring 1",
-          "id": 279867,
-          "name": "Slain Baron's Signet",
+          "id": 11981,
+          "name": "Lead Band of the Gorilla",
+          "quality": "UNCOMMON"
+        },
+        {
+          "slot": "Ring 2",
+          "id": 5351,
+          "name": "Bounty Hunter's Ring",
           "quality": "UNCOMMON"
         },
         {
@@ -1449,8 +1468,8 @@
         },
         {
           "slot": "Main Hand",
-          "id": 251533,
-          "name": "Forsaken Greataxe",
+          "id": 270018,
+          "name": "Hammerbone",
           "quality": "RARE"
         },
         {
