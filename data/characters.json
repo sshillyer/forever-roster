@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-19T12:24:33.311Z",
+  "updated_at": "2026-12-19T23:54:46.116Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -911,7 +911,7 @@
       "name": "Dread Reckoning",
       "slug": "dread-reckoning",
       "ok": true,
-      "level": 23,
+      "level": 24,
       "race": "Undead",
       "class": "Paladin",
       "faction": "Horde",
@@ -920,13 +920,13 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797679042000,
+      "last_login": 1797718130000,
       "spec": {
         "active": "Retribution",
         "trees": [
           {
             "name": "Retribution",
-            "points": 19
+            "points": 20
           }
         ]
       },
@@ -975,8 +975,8 @@
         },
         {
           "slot": "Chest",
-          "id": 3306,
-          "name": "Brackwater Vest",
+          "id": 14744,
+          "name": "Hulking Chestguard",
           "quality": "UNCOMMON"
         },
         {
@@ -999,9 +999,9 @@
         },
         {
           "slot": "Wrist",
-          "id": 286981,
-          "name": "Death Bindings",
-          "quality": "RARE"
+          "id": 14750,
+          "name": "Slayer's Cuffs",
+          "quality": "UNCOMMON"
         },
         {
           "slot": "Hands",
@@ -1040,7 +1040,7 @@
       "name": "Burnin Hell",
       "slug": "burnin-hell",
       "ok": true,
-      "level": 23,
+      "level": 24,
       "race": "Undead",
       "class": "Mage",
       "faction": "Horde",
@@ -1049,13 +1049,13 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797679045000,
+      "last_login": 1797718135000,
       "spec": {
         "active": "Arcane",
         "trees": [
           {
             "name": "Arcane",
-            "points": 16
+            "points": 17
           },
           {
             "name": "Frost",
@@ -1067,14 +1067,14 @@
         {
           "name": "Skinning",
           "kind": "primary",
-          "skill": 132,
+          "skill": 134,
           "max": 225,
           "tier": "Skinning"
         },
         {
           "name": "Herbalism",
           "kind": "primary",
-          "skill": 37,
+          "skill": 38,
           "max": 75,
           "tier": "Herbalism"
         },
@@ -1150,9 +1150,9 @@
         },
         {
           "slot": "Ring 2",
-          "id": 5351,
-          "name": "Bounty Hunter's Ring",
-          "quality": "UNCOMMON"
+          "id": 6463,
+          "name": "Deep Fathom Ring",
+          "quality": "RARE"
         },
         {
           "slot": "Back",
@@ -1162,8 +1162,8 @@
         },
         {
           "slot": "Main Hand",
-          "id": 251534,
-          "name": "Gnarled Necromancer's Staff",
+          "id": 6505,
+          "name": "Crescent Staff",
           "quality": "RARE"
         },
         {
