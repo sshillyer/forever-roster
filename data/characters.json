@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-19T23:54:46.116Z",
+  "updated_at": "2026-12-20T05:13:20.700Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -911,7 +911,7 @@
       "name": "Dread Reckoning",
       "slug": "dread-reckoning",
       "ok": true,
-      "level": 24,
+      "level": 25,
       "race": "Undead",
       "class": "Paladin",
       "faction": "Horde",
@@ -920,13 +920,13 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797718130000,
+      "last_login": 1797739250000,
       "spec": {
         "active": "Retribution",
         "trees": [
           {
             "name": "Retribution",
-            "points": 20
+            "points": 21
           }
         ]
       },
@@ -934,7 +934,7 @@
         {
           "name": "Mining",
           "kind": "primary",
-          "skill": 117,
+          "skill": 121,
           "max": 150,
           "tier": "Mining"
         },
@@ -955,7 +955,7 @@
         {
           "name": "First Aid",
           "kind": "secondary",
-          "skill": 64,
+          "skill": 115,
           "max": 150,
           "tier": "First Aid"
         }
@@ -1017,8 +1017,8 @@
         },
         {
           "slot": "Ring 2",
-          "id": 5351,
-          "name": "Bounty Hunter's Ring",
+          "id": 281673,
+          "name": "Loop of Sacrifice",
           "quality": "UNCOMMON"
         },
         {
@@ -1040,7 +1040,7 @@
       "name": "Burnin Hell",
       "slug": "burnin-hell",
       "ok": true,
-      "level": 24,
+      "level": 25,
       "race": "Undead",
       "class": "Mage",
       "faction": "Horde",
@@ -1049,13 +1049,13 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797718135000,
+      "last_login": 1797739254000,
       "spec": {
         "active": "Arcane",
         "trees": [
           {
             "name": "Arcane",
-            "points": 17
+            "points": 18
           },
           {
             "name": "Frost",
@@ -1067,14 +1067,14 @@
         {
           "name": "Skinning",
           "kind": "primary",
-          "skill": 134,
+          "skill": 159,
           "max": 225,
           "tier": "Skinning"
         },
         {
           "name": "Herbalism",
           "kind": "primary",
-          "skill": 38,
+          "skill": 40,
           "max": 75,
           "tier": "Herbalism"
         },
@@ -1088,7 +1088,7 @@
         {
           "name": "First Aid",
           "kind": "secondary",
-          "skill": 20,
+          "skill": 50,
           "max": 75,
           "tier": "First Aid"
         }
@@ -1144,8 +1144,8 @@
         },
         {
           "slot": "Ring 1",
-          "id": 279867,
-          "name": "Slain Baron's Signet",
+          "id": 11984,
+          "name": "Cobalt Ring of Intellect",
           "quality": "UNCOMMON"
         },
         {
