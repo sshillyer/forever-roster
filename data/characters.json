@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-20T05:13:20.700Z",
+  "updated_at": "2026-12-20T12:31:02.012Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -349,17 +349,17 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797670062000,
+      "last_login": 1797747562000,
       "spec": {
-        "active": "Beast Mastery",
+        "active": "Survival",
         "trees": [
-          {
-            "name": "Beast Mastery",
-            "points": 31
-          },
           {
             "name": "Marksmanship",
             "points": 20
+          },
+          {
+            "name": "Survival",
+            "points": 31
           }
         ]
       },
@@ -367,7 +367,7 @@
         {
           "name": "Leatherworking",
           "kind": "primary",
-          "skill": 257,
+          "skill": 258,
           "max": 300,
           "tier": "Leatherworking"
         },
@@ -487,9 +487,9 @@
         },
         {
           "slot": "Back",
-          "id": 15804,
-          "name": "Cerise Drape",
-          "quality": "UNCOMMON"
+          "id": 11626,
+          "name": "Blackveil Cape",
+          "quality": "RARE"
         },
         {
           "slot": "Main Hand",
@@ -525,7 +525,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797585148000,
+      "last_login": 1797747612000,
       "spec": {
         "active": "Feral Combat",
         "trees": [
@@ -920,7 +920,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797739250000,
+      "last_login": 1797747680000,
       "spec": {
         "active": "Retribution",
         "trees": [
@@ -1049,7 +1049,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797739254000,
+      "last_login": 1797747677000,
       "spec": {
         "active": "Arcane",
         "trees": [
