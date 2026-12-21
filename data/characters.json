@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-20T19:22:46.397Z",
+  "updated_at": "2026-12-21T00:27:46.958Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -179,17 +179,17 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797103138000,
+      "last_login": 1797803538000,
       "spec": {
-        "active": "Discipline",
+        "active": "Shadow Magic",
         "trees": [
           {
             "name": "Discipline",
-            "points": 21
+            "points": 3
           },
           {
-            "name": "Holy",
-            "points": 15
+            "name": "Shadow Magic",
+            "points": 33
           }
         ]
       },
@@ -197,14 +197,14 @@
         {
           "name": "Alchemy",
           "kind": "primary",
-          "skill": 225,
-          "max": 225,
+          "skill": 277,
+          "max": 300,
           "tier": "Alchemy"
         },
         {
           "name": "Herbalism",
           "kind": "primary",
-          "skill": 183,
+          "skill": 186,
           "max": 225,
           "tier": "Herbalism"
         },
@@ -349,17 +349,17 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797788608000,
+      "last_login": 1797796145000,
       "spec": {
-        "active": "Survival",
+        "active": "Beast Mastery",
         "trees": [
+          {
+            "name": "Beast Mastery",
+            "points": 31
+          },
           {
             "name": "Marksmanship",
             "points": 20
-          },
-          {
-            "name": "Survival",
-            "points": 31
           }
         ]
       },
@@ -525,7 +525,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797747612000,
+      "last_login": 1797796138000,
       "spec": {
         "active": "Feral Combat",
         "trees": [
@@ -660,9 +660,9 @@
         },
         {
           "slot": "Back",
-          "id": 8215,
-          "name": "Wild Leather Cloak of the Beast",
-          "quality": "UNCOMMON"
+          "id": 276737,
+          "name": "Cloak of the Tidemistress",
+          "quality": "RARE"
         },
         {
           "slot": "Main Hand",
