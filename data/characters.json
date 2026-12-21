@@ -1,12 +1,12 @@
 {
   "region": "us",
-  "updated_at": "2026-12-21T00:27:46.958Z",
+  "updated_at": "2026-12-21T10:46:16.900Z",
   "characters": [
     {
       "name": "Rotten Hell",
       "slug": "rotten-hell",
       "ok": true,
-      "level": 40,
+      "level": 42,
       "race": "Undead",
       "class": "Warlock",
       "faction": "Horde",
@@ -15,13 +15,13 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797406082000,
+      "last_login": 1797837815000,
       "spec": {
         "active": "Demonology",
         "trees": [
           {
             "name": "Affliction",
-            "points": 5
+            "points": 7
           },
           {
             "name": "Demonology",
@@ -170,7 +170,7 @@
       "name": "Bone Mender",
       "slug": "bone-mender",
       "ok": true,
-      "level": 40,
+      "level": 42,
       "race": "Undead",
       "class": "Priest",
       "faction": "Horde",
@@ -179,13 +179,13 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797803538000,
+      "last_login": 1797837820000,
       "spec": {
         "active": "Shadow Magic",
         "trees": [
           {
             "name": "Discipline",
-            "points": 3
+            "points": 5
           },
           {
             "name": "Shadow Magic",
@@ -197,14 +197,14 @@
         {
           "name": "Alchemy",
           "kind": "primary",
-          "skill": 277,
+          "skill": 300,
           "max": 300,
           "tier": "Alchemy"
         },
         {
           "name": "Herbalism",
           "kind": "primary",
-          "skill": 186,
+          "skill": 190,
           "max": 225,
           "tier": "Herbalism"
         },
@@ -323,8 +323,8 @@
         },
         {
           "slot": "Main Hand",
-          "id": 274606,
-          "name": "Bloodspine Staff",
+          "id": 6689,
+          "name": "Wind Spirit Staff",
           "quality": "RARE"
         },
         {
@@ -349,17 +349,17 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797796145000,
+      "last_login": 1797817519000,
       "spec": {
-        "active": "Beast Mastery",
+        "active": "Survival",
         "trees": [
-          {
-            "name": "Beast Mastery",
-            "points": 31
-          },
           {
             "name": "Marksmanship",
             "points": 20
+          },
+          {
+            "name": "Survival",
+            "points": 31
           }
         ]
       },
