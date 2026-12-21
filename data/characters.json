@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-21T10:46:16.900Z",
+  "updated_at": "2026-12-21T21:08:05.683Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -15,7 +15,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797837815000,
+      "last_login": 1797884969000,
       "spec": {
         "active": "Demonology",
         "trees": [
@@ -123,9 +123,9 @@
         },
         {
           "slot": "Ring 1",
-          "id": 6750,
-          "name": "Snake Hoop",
-          "quality": "UNCOMMON"
+          "id": 275043,
+          "name": "Bloodmaster's Ring",
+          "quality": "RARE"
         },
         {
           "slot": "Ring 2",
@@ -179,7 +179,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797837820000,
+      "last_login": 1797884967000,
       "spec": {
         "active": "Shadow Magic",
         "trees": [
@@ -204,7 +204,7 @@
         {
           "name": "Herbalism",
           "kind": "primary",
-          "skill": 190,
+          "skill": 196,
           "max": 225,
           "tier": "Herbalism"
         },
@@ -293,14 +293,14 @@
         },
         {
           "slot": "Ring 1",
-          "id": 279845,
-          "name": "Solid Gold Band",
-          "quality": "UNCOMMON"
+          "id": 275043,
+          "name": "Bloodmaster's Ring",
+          "quality": "RARE"
         },
         {
           "slot": "Ring 2",
-          "id": 6750,
-          "name": "Snake Hoop",
+          "id": 279845,
+          "name": "Solid Gold Band",
           "quality": "UNCOMMON"
         },
         {
@@ -349,7 +349,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797817519000,
+      "last_login": 1797879230000,
       "spec": {
         "active": "Survival",
         "trees": [
