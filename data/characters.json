@@ -1,12 +1,12 @@
 {
   "region": "us",
-  "updated_at": "2026-12-21T21:08:05.683Z",
+  "updated_at": "2026-12-22T02:42:46.632Z",
   "characters": [
     {
       "name": "Rotten Hell",
       "slug": "rotten-hell",
       "ok": true,
-      "level": 42,
+      "level": 43,
       "race": "Undead",
       "class": "Warlock",
       "faction": "Horde",
@@ -15,13 +15,13 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797884969000,
+      "last_login": 1797901300000,
       "spec": {
         "active": "Demonology",
         "trees": [
           {
             "name": "Affliction",
-            "points": 7
+            "points": 8
           },
           {
             "name": "Demonology",
@@ -179,17 +179,17 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797884967000,
+      "last_login": 1797901304000,
       "spec": {
-        "active": "Shadow Magic",
+        "active": "Discipline",
         "trees": [
           {
             "name": "Discipline",
-            "points": 5
+            "points": 21
           },
           {
-            "name": "Shadow Magic",
-            "points": 33
+            "name": "Holy",
+            "points": 17
           }
         ]
       },
@@ -204,7 +204,7 @@
         {
           "name": "Herbalism",
           "kind": "primary",
-          "skill": 196,
+          "skill": 198,
           "max": 225,
           "tier": "Herbalism"
         },
@@ -299,8 +299,8 @@
         },
         {
           "slot": "Ring 2",
-          "id": 279845,
-          "name": "Solid Gold Band",
+          "id": 6750,
+          "name": "Snake Hoop",
           "quality": "UNCOMMON"
         },
         {
@@ -323,8 +323,8 @@
         },
         {
           "slot": "Main Hand",
-          "id": 6689,
-          "name": "Wind Spirit Staff",
+          "id": 274606,
+          "name": "Bloodspine Staff",
           "quality": "RARE"
         },
         {
@@ -349,7 +349,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797879230000,
+      "last_login": 1797900589000,
       "spec": {
         "active": "Survival",
         "trees": [
@@ -525,7 +525,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797796138000,
+      "last_login": 1797899201000,
       "spec": {
         "active": "Feral Combat",
         "trees": [
