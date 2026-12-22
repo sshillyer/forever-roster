@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-22T02:42:46.632Z",
+  "updated_at": "2026-12-22T10:24:21.548Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -15,7 +15,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797901300000,
+      "last_login": 1797925584000,
       "spec": {
         "active": "Demonology",
         "trees": [
@@ -170,7 +170,7 @@
       "name": "Bone Mender",
       "slug": "bone-mender",
       "ok": true,
-      "level": 42,
+      "level": 43,
       "race": "Undead",
       "class": "Priest",
       "faction": "Horde",
@@ -179,7 +179,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797901304000,
+      "last_login": 1797930028000,
       "spec": {
         "active": "Discipline",
         "trees": [
@@ -189,7 +189,7 @@
           },
           {
             "name": "Holy",
-            "points": 17
+            "points": 18
           }
         ]
       },
@@ -263,8 +263,8 @@
         },
         {
           "slot": "Waist",
-          "id": 271210,
-          "name": "Tuskwrap Belt",
+          "id": 286429,
+          "name": "Big-Belly Belt",
           "quality": "RARE"
         },
         {
@@ -281,8 +281,8 @@
         },
         {
           "slot": "Wrist",
-          "id": 279883,
-          "name": "Mutinous Cuffs",
+          "id": 279860,
+          "name": "Convert's Bindings",
           "quality": "UNCOMMON"
         },
         {
@@ -299,8 +299,8 @@
         },
         {
           "slot": "Ring 2",
-          "id": 6750,
-          "name": "Snake Hoop",
+          "id": 279845,
+          "name": "Solid Gold Band",
           "quality": "UNCOMMON"
         },
         {
@@ -317,14 +317,14 @@
         },
         {
           "slot": "Back",
-          "id": 15468,
-          "name": "Windsong Drape",
+          "id": 275050,
+          "name": "Cloak of the Cult",
           "quality": "UNCOMMON"
         },
         {
           "slot": "Main Hand",
-          "id": 274606,
-          "name": "Bloodspine Staff",
+          "id": 279853,
+          "name": "Stick No Rock",
           "quality": "RARE"
         },
         {
@@ -349,17 +349,21 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797900589000,
+      "last_login": 1797925217000,
       "spec": {
         "active": "Survival",
         "trees": [
           {
+            "name": "Beast Mastery",
+            "points": 16
+          },
+          {
             "name": "Marksmanship",
-            "points": 20
+            "points": 10
           },
           {
             "name": "Survival",
-            "points": 31
+            "points": 25
           }
         ]
       },
@@ -367,7 +371,7 @@
         {
           "name": "Leatherworking",
           "kind": "primary",
-          "skill": 258,
+          "skill": 259,
           "max": 300,
           "tier": "Leatherworking"
         },
@@ -493,8 +497,14 @@
         },
         {
           "slot": "Main Hand",
-          "id": 279910,
-          "name": "Beastslayer's Trident",
+          "id": 12791,
+          "name": "Barman Shanker",
+          "quality": "RARE"
+        },
+        {
+          "slot": "Off Hand",
+          "id": 279474,
+          "name": "Dustwallow Dirk",
           "quality": "RARE"
         },
         {
@@ -525,7 +535,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797899201000,
+      "last_login": 1797919023000,
       "spec": {
         "active": "Feral Combat",
         "trees": [
