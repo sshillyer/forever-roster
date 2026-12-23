@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-23T01:27:32.756Z",
+  "updated_at": "2026-12-23T10:18:15.901Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -349,21 +349,17 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797925217000,
+      "last_login": 1797997205000,
       "spec": {
-        "active": "Survival",
+        "active": "Beast Mastery",
         "trees": [
           {
             "name": "Beast Mastery",
-            "points": 16
+            "points": 31
           },
           {
             "name": "Marksmanship",
-            "points": 10
-          },
-          {
-            "name": "Survival",
-            "points": 25
+            "points": 20
           }
         ]
       },
@@ -535,7 +531,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797919023000,
+      "last_login": 1797993414000,
       "spec": {
         "active": "Feral Combat",
         "trees": [
@@ -921,7 +917,7 @@
       "name": "Dread Reckoning",
       "slug": "dread-reckoning",
       "ok": true,
-      "level": 25,
+      "level": 27,
       "race": "Undead",
       "class": "Paladin",
       "faction": "Horde",
@@ -930,13 +926,13 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797790702000,
+      "last_login": 1798017061000,
       "spec": {
         "active": "Retribution",
         "trees": [
           {
             "name": "Retribution",
-            "points": 21
+            "points": 23
           }
         ]
       },
@@ -1039,8 +1035,14 @@
         },
         {
           "slot": "Main Hand",
-          "id": 286977,
-          "name": "Sword of the Fallen",
+          "id": 6504,
+          "name": "Wingblade",
+          "quality": "RARE"
+        },
+        {
+          "slot": "Off Hand",
+          "id": 271213,
+          "name": "Mirror of Rath'mael",
           "quality": "RARE"
         }
       ],
@@ -1050,7 +1052,7 @@
       "name": "Burnin Hell",
       "slug": "burnin-hell",
       "ok": true,
-      "level": 25,
+      "level": 26,
       "race": "Undead",
       "class": "Mage",
       "faction": "Horde",
@@ -1059,13 +1061,13 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797790698000,
+      "last_login": 1798014805000,
       "spec": {
         "active": "Arcane",
         "trees": [
           {
             "name": "Arcane",
-            "points": 18
+            "points": 19
           },
           {
             "name": "Frost",
@@ -1077,7 +1079,7 @@
         {
           "name": "Skinning",
           "kind": "primary",
-          "skill": 159,
+          "skill": 165,
           "max": 225,
           "tier": "Skinning"
         },
@@ -1104,6 +1106,12 @@
         }
       ],
       "equipment": [
+        {
+          "slot": "Neck",
+          "id": 281265,
+          "name": "Roadwatcher's Confidence",
+          "quality": "UNCOMMON"
+        },
         {
           "slot": "Shoulders",
           "id": 14182,
@@ -1136,8 +1144,8 @@
         },
         {
           "slot": "Feet",
-          "id": 4312,
-          "name": "Soft-soled Linen Boots",
+          "id": 6482,
+          "name": "Firewalker Boots",
           "quality": "UNCOMMON"
         },
         {
@@ -1219,7 +1227,7 @@
       "name": "Kruul Ironhide",
       "slug": "kruul-ironhide",
       "ok": true,
-      "level": 25,
+      "level": 26,
       "race": "Tauren",
       "class": "Warrior",
       "faction": "Horde",
@@ -1228,13 +1236,13 @@
       "guild": null,
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797988111000,
+      "last_login": 1798010055000,
       "spec": {
         "active": "Protection",
         "trees": [
           {
             "name": "Protection",
-            "points": 21
+            "points": 22
           }
         ]
       },
@@ -1263,7 +1271,7 @@
         {
           "name": "First Aid",
           "kind": "secondary",
-          "skill": 101,
+          "skill": 113,
           "max": 150,
           "tier": "First Aid"
         }
@@ -1331,9 +1339,9 @@
         },
         {
           "slot": "Ring 2",
-          "id": 5351,
-          "name": "Bounty Hunter's Ring",
-          "quality": "UNCOMMON"
+          "id": 6414,
+          "name": "Seal of Sylvanas",
+          "quality": "RARE"
         },
         {
           "slot": "Back",
@@ -1343,8 +1351,8 @@
         },
         {
           "slot": "Main Hand",
-          "id": 6504,
-          "name": "Wingblade",
+          "id": 6220,
+          "name": "Meteor Shard",
           "quality": "RARE"
         },
         {
@@ -1355,8 +1363,8 @@
         },
         {
           "slot": "Ranged",
-          "id": 5346,
-          "name": "Orcish Battle Bow",
+          "id": 15284,
+          "name": "Long Battle Bow",
           "quality": "UNCOMMON"
         },
         {
@@ -1372,7 +1380,7 @@
       "name": "Kynd Stormhide",
       "slug": "kynd-stormhide",
       "ok": true,
-      "level": 25,
+      "level": 27,
       "race": "Tauren",
       "class": "Shaman",
       "faction": "Horde",
@@ -1381,13 +1389,13 @@
       "guild": null,
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797988115000,
+      "last_login": 1798010053000,
       "spec": {
         "active": "Enhancement",
         "trees": [
           {
             "name": "Enhancement",
-            "points": 21
+            "points": 23
           }
         ]
       },
@@ -1395,7 +1403,7 @@
         {
           "name": "Leatherworking",
           "kind": "primary",
-          "skill": 1,
+          "skill": 21,
           "max": 75,
           "tier": "Leatherworking"
         },
@@ -1416,7 +1424,7 @@
         {
           "name": "First Aid",
           "kind": "secondary",
-          "skill": 1,
+          "skill": 15,
           "max": 75,
           "tier": "First Aid"
         }
@@ -1454,8 +1462,8 @@
         },
         {
           "slot": "Feet",
-          "id": 252449,
-          "name": "Hillman's Leather Boots",
+          "id": 3741,
+          "name": "Stomping Boots",
           "quality": "UNCOMMON"
         },
         {
@@ -1472,15 +1480,15 @@
         },
         {
           "slot": "Ring 1",
-          "id": 11981,
-          "name": "Lead Band of the Gorilla",
-          "quality": "UNCOMMON"
+          "id": 6321,
+          "name": "Silverlaine's Family Seal",
+          "quality": "RARE"
         },
         {
           "slot": "Ring 2",
-          "id": 281673,
-          "name": "Loop of Sacrifice",
-          "quality": "UNCOMMON"
+          "id": 6414,
+          "name": "Seal of Sylvanas",
+          "quality": "RARE"
         },
         {
           "slot": "Back",
