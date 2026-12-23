@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-22T10:24:21.548Z",
+  "updated_at": "2026-12-23T01:27:32.756Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -15,7 +15,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797925584000,
+      "last_login": 1797981271000,
       "spec": {
         "active": "Demonology",
         "trees": [
@@ -69,15 +69,15 @@
       "equipment": [
         {
           "slot": "Head",
-          "id": 7432,
-          "name": "Twilight Cowl of the Hierophant",
-          "quality": "UNCOMMON"
+          "id": 275010,
+          "name": "Strongly Scented Hood",
+          "quality": "RARE"
         },
         {
           "slot": "Neck",
-          "id": 15690,
-          "name": "Kodobone Necklace",
-          "quality": "UNCOMMON"
+          "id": 275004,
+          "name": "Chain of the Corruptor",
+          "quality": "RARE"
         },
         {
           "slot": "Shoulders",
@@ -179,17 +179,17 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797930028000,
+      "last_login": 1797981276000,
       "spec": {
-        "active": "Discipline",
+        "active": "Shadow Magic",
         "trees": [
           {
             "name": "Discipline",
-            "points": 21
+            "points": 6
           },
           {
-            "name": "Holy",
-            "points": 18
+            "name": "Shadow Magic",
+            "points": 33
           }
         ]
       },
@@ -204,7 +204,7 @@
         {
           "name": "Herbalism",
           "kind": "primary",
-          "skill": 198,
+          "skill": 201,
           "max": 225,
           "tier": "Herbalism"
         },
@@ -1228,7 +1228,7 @@
       "guild": null,
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797659835000,
+      "last_login": 1797988111000,
       "spec": {
         "active": "Protection",
         "trees": [
@@ -1242,7 +1242,7 @@
         {
           "name": "Mining",
           "kind": "primary",
-          "skill": 101,
+          "skill": 102,
           "max": 150,
           "tier": "Mining"
         },
@@ -1277,8 +1277,8 @@
         },
         {
           "slot": "Shoulders",
-          "id": 3480,
-          "name": "Rough Bronze Shoulders",
+          "id": 6597,
+          "name": "Battleforge Shoulderguards of the Beast",
           "quality": "UNCOMMON"
         },
         {
@@ -1319,8 +1319,8 @@
         },
         {
           "slot": "Hands",
-          "id": 14747,
-          "name": "Hulking Gauntlets",
+          "id": 3485,
+          "name": "Green Iron Gauntlets",
           "quality": "UNCOMMON"
         },
         {
@@ -1381,7 +1381,7 @@
       "guild": null,
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797659839000,
+      "last_login": 1797988115000,
       "spec": {
         "active": "Enhancement",
         "trees": [
@@ -1402,7 +1402,7 @@
         {
           "name": "Skinning",
           "kind": "primary",
-          "skill": 123,
+          "skill": 150,
           "max": 150,
           "tier": "Skinning"
         },
