@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-24T01:32:00.948Z",
+  "updated_at": "2026-12-24T10:34:08.151Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -531,7 +531,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798062527000,
+      "last_login": 1798090308000,
       "spec": {
         "active": "Feral Combat",
         "trees": [
@@ -1233,7 +1233,7 @@
       "name": "Kruul Ironhide",
       "slug": "kruul-ironhide",
       "ok": true,
-      "level": 26,
+      "level": 28,
       "race": "Tauren",
       "class": "Warrior",
       "faction": "Horde",
@@ -1242,13 +1242,13 @@
       "guild": null,
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798010055000,
+      "last_login": 1798106285000,
       "spec": {
         "active": "Protection",
         "trees": [
           {
             "name": "Protection",
-            "points": 22
+            "points": 24
           }
         ]
       },
@@ -1256,7 +1256,7 @@
         {
           "name": "Mining",
           "kind": "primary",
-          "skill": 102,
+          "skill": 103,
           "max": 150,
           "tier": "Mining"
         },
@@ -1375,9 +1375,9 @@
         },
         {
           "slot": "Ammo",
-          "id": 2512,
-          "name": "Rough Arrow",
-          "quality": "COMMON"
+          "id": 3464,
+          "name": "Feathered Arrow",
+          "quality": "UNCOMMON"
         }
       ],
       "avatar": "https://render.worldofwarcraft.com/forever-us/character/6923/146/90859922-avatar.jpg"
@@ -1386,7 +1386,7 @@
       "name": "Kynd Stormhide",
       "slug": "kynd-stormhide",
       "ok": true,
-      "level": 27,
+      "level": 28,
       "race": "Tauren",
       "class": "Shaman",
       "faction": "Horde",
@@ -1395,13 +1395,13 @@
       "guild": null,
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798010053000,
+      "last_login": 1798106288000,
       "spec": {
         "active": "Enhancement",
         "trees": [
           {
             "name": "Enhancement",
-            "points": 23
+            "points": 24
           }
         ]
       },
