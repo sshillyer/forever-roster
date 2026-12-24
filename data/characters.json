@@ -1,12 +1,12 @@
 {
   "region": "us",
-  "updated_at": "2026-12-23T10:18:15.901Z",
+  "updated_at": "2026-12-24T01:32:00.948Z",
   "characters": [
     {
       "name": "Rotten Hell",
       "slug": "rotten-hell",
       "ok": true,
-      "level": 43,
+      "level": 44,
       "race": "Undead",
       "class": "Warlock",
       "faction": "Horde",
@@ -15,13 +15,13 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797981271000,
+      "last_login": 1798072821000,
       "spec": {
         "active": "Demonology",
         "trees": [
           {
             "name": "Affliction",
-            "points": 8
+            "points": 9
           },
           {
             "name": "Demonology",
@@ -170,7 +170,7 @@
       "name": "Bone Mender",
       "slug": "bone-mender",
       "ok": true,
-      "level": 43,
+      "level": 44,
       "race": "Undead",
       "class": "Priest",
       "faction": "Horde",
@@ -179,13 +179,13 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797981276000,
+      "last_login": 1798072832000,
       "spec": {
         "active": "Shadow Magic",
         "trees": [
           {
             "name": "Discipline",
-            "points": 6
+            "points": 7
           },
           {
             "name": "Shadow Magic",
@@ -263,8 +263,8 @@
         },
         {
           "slot": "Waist",
-          "id": 286429,
-          "name": "Big-Belly Belt",
+          "id": 271210,
+          "name": "Tuskwrap Belt",
           "quality": "RARE"
         },
         {
@@ -281,8 +281,8 @@
         },
         {
           "slot": "Wrist",
-          "id": 279860,
-          "name": "Convert's Bindings",
+          "id": 279883,
+          "name": "Mutinous Cuffs",
           "quality": "UNCOMMON"
         },
         {
@@ -299,8 +299,8 @@
         },
         {
           "slot": "Ring 2",
-          "id": 279845,
-          "name": "Solid Gold Band",
+          "id": 6750,
+          "name": "Snake Hoop",
           "quality": "UNCOMMON"
         },
         {
@@ -317,14 +317,14 @@
         },
         {
           "slot": "Back",
-          "id": 275050,
-          "name": "Cloak of the Cult",
+          "id": 15468,
+          "name": "Windsong Drape",
           "quality": "UNCOMMON"
         },
         {
           "slot": "Main Hand",
-          "id": 279853,
-          "name": "Stick No Rock",
+          "id": 274606,
+          "name": "Bloodspine Staff",
           "quality": "RARE"
         },
         {
@@ -531,7 +531,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797993414000,
+      "last_login": 1798062527000,
       "spec": {
         "active": "Feral Combat",
         "trees": [
@@ -926,7 +926,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798017061000,
+      "last_login": 1798057104000,
       "spec": {
         "active": "Retribution",
         "trees": [
@@ -968,9 +968,15 @@
       ],
       "equipment": [
         {
+          "slot": "Head",
+          "id": 273645,
+          "name": "Blindwatcher's Sight",
+          "quality": "RARE"
+        },
+        {
           "slot": "Shoulders",
-          "id": 3480,
-          "name": "Rough Bronze Shoulders",
+          "id": 3840,
+          "name": "Green Iron Shoulders",
           "quality": "UNCOMMON"
         },
         {
@@ -993,8 +999,8 @@
         },
         {
           "slot": "Legs",
-          "id": 14727,
-          "name": "War Paint Legguards",
+          "id": 14757,
+          "name": "Slayer's Pants",
           "quality": "UNCOMMON"
         },
         {
@@ -1005,26 +1011,26 @@
         },
         {
           "slot": "Wrist",
-          "id": 14750,
-          "name": "Slayer's Cuffs",
-          "quality": "UNCOMMON"
+          "id": 3230,
+          "name": "Black Wolf Bracers",
+          "quality": "RARE"
         },
         {
           "slot": "Hands",
-          "id": 14747,
-          "name": "Hulking Gauntlets",
+          "id": 3485,
+          "name": "Green Iron Gauntlets",
           "quality": "UNCOMMON"
         },
         {
           "slot": "Ring 1",
-          "id": 279867,
-          "name": "Slain Baron's Signet",
-          "quality": "UNCOMMON"
+          "id": 6414,
+          "name": "Seal of Sylvanas",
+          "quality": "RARE"
         },
         {
           "slot": "Ring 2",
-          "id": 281673,
-          "name": "Loop of Sacrifice",
+          "id": 279867,
+          "name": "Slain Baron's Signet",
           "quality": "UNCOMMON"
         },
         {
@@ -1035,14 +1041,8 @@
         },
         {
           "slot": "Main Hand",
-          "id": 6504,
-          "name": "Wingblade",
-          "quality": "RARE"
-        },
-        {
-          "slot": "Off Hand",
-          "id": 271213,
-          "name": "Mirror of Rath'mael",
+          "id": 286977,
+          "name": "Sword of the Fallen",
           "quality": "RARE"
         }
       ],
@@ -1052,7 +1052,7 @@
       "name": "Burnin Hell",
       "slug": "burnin-hell",
       "ok": true,
-      "level": 26,
+      "level": 27,
       "race": "Undead",
       "class": "Mage",
       "faction": "Horde",
@@ -1061,13 +1061,13 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798014805000,
+      "last_login": 1798057173000,
       "spec": {
         "active": "Arcane",
         "trees": [
           {
             "name": "Arcane",
-            "points": 19
+            "points": 20
           },
           {
             "name": "Frost",
@@ -1084,11 +1084,11 @@
           "tier": "Skinning"
         },
         {
-          "name": "Herbalism",
+          "name": "Enchanting",
           "kind": "primary",
-          "skill": 40,
-          "max": 75,
-          "tier": "Herbalism"
+          "skill": 150,
+          "max": 150,
+          "tier": "Enchanting"
         },
         {
           "name": "Cooking",
@@ -1106,6 +1106,12 @@
         }
       ],
       "equipment": [
+        {
+          "slot": "Head",
+          "id": 7050,
+          "name": "Silk Headband",
+          "quality": "UNCOMMON"
+        },
         {
           "slot": "Neck",
           "id": 281265,
@@ -1132,9 +1138,9 @@
         },
         {
           "slot": "Waist",
-          "id": 14194,
-          "name": "Raincaller Cord of the Elder",
-          "quality": "UNCOMMON"
+          "id": 6392,
+          "name": "Belt of Arugal",
+          "quality": "RARE"
         },
         {
           "slot": "Legs",
@@ -1168,14 +1174,14 @@
         },
         {
           "slot": "Ring 2",
-          "id": 6463,
-          "name": "Deep Fathom Ring",
+          "id": 6414,
+          "name": "Seal of Sylvanas",
           "quality": "RARE"
         },
         {
           "slot": "Back",
-          "id": 14188,
-          "name": "Raincaller Cloak of the Physician",
+          "id": 3719,
+          "name": "Hillman's Cloak",
           "quality": "UNCOMMON"
         },
         {
@@ -1186,8 +1192,8 @@
         },
         {
           "slot": "Ranged",
-          "id": 11288,
-          "name": "Greater Magic Wand",
+          "id": 5214,
+          "name": "Wand of Eventide",
           "quality": "UNCOMMON"
         }
       ],
