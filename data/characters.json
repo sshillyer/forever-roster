@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-25T01:25:03.599Z",
+  "updated_at": "2026-12-25T10:43:42.522Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -15,7 +15,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798160074000,
+      "last_login": 1798177186000,
       "spec": {
         "active": "Demonology",
         "trees": [
@@ -33,7 +33,7 @@
         {
           "name": "Tailoring",
           "kind": "primary",
-          "skill": 195,
+          "skill": 200,
           "max": 225,
           "tier": "Tailoring"
         },
@@ -179,7 +179,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798160059000,
+      "last_login": 1798177188000,
       "spec": {
         "active": "Shadow Magic",
         "trees": [
