@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-24T10:34:08.151Z",
+  "updated_at": "2026-12-25T01:25:03.599Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -15,7 +15,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798072821000,
+      "last_login": 1798160074000,
       "spec": {
         "active": "Demonology",
         "trees": [
@@ -179,7 +179,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798072832000,
+      "last_login": 1798160059000,
       "spec": {
         "active": "Shadow Magic",
         "trees": [
@@ -204,8 +204,8 @@
         {
           "name": "Herbalism",
           "kind": "primary",
-          "skill": 201,
-          "max": 225,
+          "skill": 204,
+          "max": 300,
           "tier": "Herbalism"
         },
         {
@@ -263,8 +263,8 @@
         },
         {
           "slot": "Waist",
-          "id": 271210,
-          "name": "Tuskwrap Belt",
+          "id": 286429,
+          "name": "Big-Belly Belt",
           "quality": "RARE"
         },
         {
@@ -281,8 +281,8 @@
         },
         {
           "slot": "Wrist",
-          "id": 279883,
-          "name": "Mutinous Cuffs",
+          "id": 279860,
+          "name": "Convert's Bindings",
           "quality": "UNCOMMON"
         },
         {
@@ -299,8 +299,8 @@
         },
         {
           "slot": "Ring 2",
-          "id": 6750,
-          "name": "Snake Hoop",
+          "id": 279845,
+          "name": "Solid Gold Band",
           "quality": "UNCOMMON"
         },
         {
@@ -317,14 +317,14 @@
         },
         {
           "slot": "Back",
-          "id": 15468,
-          "name": "Windsong Drape",
+          "id": 275050,
+          "name": "Cloak of the Cult",
           "quality": "UNCOMMON"
         },
         {
           "slot": "Main Hand",
-          "id": 274606,
-          "name": "Bloodspine Staff",
+          "id": 279853,
+          "name": "Stick No Rock",
           "quality": "RARE"
         },
         {
