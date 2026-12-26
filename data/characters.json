@@ -1,12 +1,12 @@
 {
   "region": "us",
-  "updated_at": "2026-12-25T10:43:42.522Z",
+  "updated_at": "2026-12-26T01:16:02.750Z",
   "characters": [
     {
       "name": "Rotten Hell",
       "slug": "rotten-hell",
       "ok": true,
-      "level": 44,
+      "level": 45,
       "race": "Undead",
       "class": "Warlock",
       "faction": "Horde",
@@ -15,13 +15,13 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798177186000,
+      "last_login": 1798235911000,
       "spec": {
         "active": "Demonology",
         "trees": [
           {
             "name": "Affliction",
-            "points": 9
+            "points": 10
           },
           {
             "name": "Demonology",
@@ -179,7 +179,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798177188000,
+      "last_login": 1798235908000,
       "spec": {
         "active": "Shadow Magic",
         "trees": [
