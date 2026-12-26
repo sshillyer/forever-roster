@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-26T01:16:02.750Z",
+  "updated_at": "2026-12-26T10:13:02.596Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -15,7 +15,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798235911000,
+      "last_login": 1798277376000,
       "spec": {
         "active": "Demonology",
         "trees": [
@@ -105,8 +105,8 @@
         },
         {
           "slot": "Feet",
-          "id": 14238,
-          "name": "Darkmist Boots of the Sorcerer",
+          "id": 20641,
+          "name": "Southsea Mojo Boots",
           "quality": "UNCOMMON"
         },
         {
@@ -117,8 +117,8 @@
         },
         {
           "slot": "Hands",
-          "id": 270030,
-          "name": "Tattered Mittens",
+          "id": 270086,
+          "name": "Oversized Ogre's Mittens",
           "quality": "UNCOMMON"
         },
         {
@@ -170,7 +170,7 @@
       "name": "Bone Mender",
       "slug": "bone-mender",
       "ok": true,
-      "level": 44,
+      "level": 45,
       "race": "Undead",
       "class": "Priest",
       "faction": "Horde",
@@ -179,13 +179,13 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798235908000,
+      "last_login": 1798277368000,
       "spec": {
         "active": "Shadow Magic",
         "trees": [
           {
             "name": "Discipline",
-            "points": 7
+            "points": 8
           },
           {
             "name": "Shadow Magic",
@@ -204,7 +204,7 @@
         {
           "name": "Herbalism",
           "kind": "primary",
-          "skill": 204,
+          "skill": 211,
           "max": 300,
           "tier": "Herbalism"
         },
@@ -275,8 +275,8 @@
         },
         {
           "slot": "Feet",
-          "id": 7434,
-          "name": "Twilight Boots of the Elder",
+          "id": 20641,
+          "name": "Southsea Mojo Boots",
           "quality": "UNCOMMON"
         },
         {
@@ -299,8 +299,8 @@
         },
         {
           "slot": "Ring 2",
-          "id": 279845,
-          "name": "Solid Gold Band",
+          "id": 6750,
+          "name": "Snake Hoop",
           "quality": "UNCOMMON"
         },
         {
@@ -317,8 +317,8 @@
         },
         {
           "slot": "Back",
-          "id": 275050,
-          "name": "Cloak of the Cult",
+          "id": 15468,
+          "name": "Windsong Drape",
           "quality": "UNCOMMON"
         },
         {
@@ -349,17 +349,21 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1797997205000,
+      "last_login": 1798270755000,
       "spec": {
-        "active": "Beast Mastery",
+        "active": "Survival",
         "trees": [
           {
             "name": "Beast Mastery",
-            "points": 31
+            "points": 16
           },
           {
             "name": "Marksmanship",
-            "points": 20
+            "points": 10
+          },
+          {
+            "name": "Survival",
+            "points": 25
           }
         ]
       },
@@ -367,7 +371,7 @@
         {
           "name": "Leatherworking",
           "kind": "primary",
-          "skill": 259,
+          "skill": 260,
           "max": 300,
           "tier": "Leatherworking"
         },
@@ -493,8 +497,8 @@
         },
         {
           "slot": "Main Hand",
-          "id": 12791,
-          "name": "Barman Shanker",
+          "id": 280029,
+          "name": "Cinderedge Crescent",
           "quality": "RARE"
         },
         {
@@ -531,7 +535,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798090308000,
+      "last_login": 1798260863000,
       "spec": {
         "active": "Feral Combat",
         "trees": [
@@ -926,7 +930,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798057104000,
+      "last_login": 1798265163000,
       "spec": {
         "active": "Retribution",
         "trees": [
@@ -1061,7 +1065,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798057173000,
+      "last_login": 1798265160000,
       "spec": {
         "active": "Arcane",
         "trees": [
