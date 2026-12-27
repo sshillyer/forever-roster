@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-26T21:58:14.117Z",
+  "updated_at": "2026-12-27T05:55:10.292Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -15,7 +15,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798316568000,
+      "last_login": 1798350387000,
       "spec": {
         "active": "Demonology",
         "trees": [
@@ -33,7 +33,7 @@
         {
           "name": "Tailoring",
           "kind": "primary",
-          "skill": 200,
+          "skill": 205,
           "max": 225,
           "tier": "Tailoring"
         },
@@ -69,8 +69,8 @@
       "equipment": [
         {
           "slot": "Head",
-          "id": 275010,
-          "name": "Strongly Scented Hood",
+          "id": 270099,
+          "name": "Magister Cowl",
           "quality": "RARE"
         },
         {
@@ -81,9 +81,9 @@
         },
         {
           "slot": "Shoulders",
-          "id": 4197,
-          "name": "Berylline Pads",
-          "quality": "RARE"
+          "id": 10029,
+          "name": "Red Mageweave Shoulders",
+          "quality": "UNCOMMON"
         },
         {
           "slot": "Chest",
@@ -153,8 +153,8 @@
         },
         {
           "slot": "Main Hand",
-          "id": 274606,
-          "name": "Bloodspine Staff",
+          "id": 18082,
+          "name": "Zum'rah's Vexing Cane",
           "quality": "RARE"
         },
         {
@@ -179,7 +179,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798316565000,
+      "last_login": 1798346465000,
       "spec": {
         "active": "Shadow Magic",
         "trees": [
@@ -208,7 +208,7 @@
         {
           "name": "Herbalism",
           "kind": "primary",
-          "skill": 217,
+          "skill": 218,
           "max": 300,
           "tier": "Herbalism"
         },
@@ -237,8 +237,8 @@
       "equipment": [
         {
           "slot": "Head",
-          "id": 9849,
-          "name": "Conjurer's Hood of the Prophet",
+          "id": 14246,
+          "name": "Darkmist Wizard Hat of the Elder",
           "quality": "UNCOMMON"
         },
         {
