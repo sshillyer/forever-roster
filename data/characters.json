@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-28T01:16:44.789Z",
+  "updated_at": "2026-12-28T11:44:33.179Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -353,7 +353,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798270755000,
+      "last_login": 1798422203000,
       "spec": {
         "active": "Survival",
         "trees": [
@@ -507,8 +507,8 @@
         },
         {
           "slot": "Off Hand",
-          "id": 279474,
-          "name": "Dustwallow Dirk",
+          "id": 18737,
+          "name": "Bone Slicing Hatchet",
           "quality": "RARE"
         },
         {
@@ -925,7 +925,7 @@
       "name": "Dread Reckoning",
       "slug": "dread-reckoning",
       "ok": true,
-      "level": 27,
+      "level": 28,
       "race": "Undead",
       "class": "Paladin",
       "faction": "Horde",
@@ -934,13 +934,13 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798265163000,
+      "last_login": 1798443718000,
       "spec": {
         "active": "Retribution",
         "trees": [
           {
             "name": "Retribution",
-            "points": 23
+            "points": 24
           }
         ]
       },
@@ -948,7 +948,7 @@
         {
           "name": "Mining",
           "kind": "primary",
-          "skill": 121,
+          "skill": 122,
           "max": 150,
           "tier": "Mining"
         },
@@ -1019,9 +1019,9 @@
         },
         {
           "slot": "Wrist",
-          "id": 3230,
-          "name": "Black Wolf Bracers",
-          "quality": "RARE"
+          "id": 14750,
+          "name": "Slayer's Cuffs",
+          "quality": "UNCOMMON"
         },
         {
           "slot": "Hands",
@@ -1037,8 +1037,8 @@
         },
         {
           "slot": "Ring 2",
-          "id": 279867,
-          "name": "Slain Baron's Signet",
+          "id": 281673,
+          "name": "Loop of Sacrifice",
           "quality": "UNCOMMON"
         },
         {
@@ -1060,7 +1060,7 @@
       "name": "Burnin Hell",
       "slug": "burnin-hell",
       "ok": true,
-      "level": 27,
+      "level": 28,
       "race": "Undead",
       "class": "Mage",
       "faction": "Horde",
@@ -1069,13 +1069,13 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798265160000,
+      "last_login": 1798443721000,
       "spec": {
         "active": "Arcane",
         "trees": [
           {
             "name": "Arcane",
-            "points": 20
+            "points": 21
           },
           {
             "name": "Frost",
@@ -1087,7 +1087,7 @@
         {
           "name": "Skinning",
           "kind": "primary",
-          "skill": 165,
+          "skill": 166,
           "max": 225,
           "tier": "Skinning"
         },
@@ -1250,7 +1250,7 @@
       "guild": null,
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798106285000,
+      "last_login": 1798445749000,
       "spec": {
         "active": "Protection",
         "trees": [
@@ -1377,8 +1377,8 @@
         },
         {
           "slot": "Ranged",
-          "id": 15284,
-          "name": "Long Battle Bow",
+          "id": 217315,
+          "name": "Precision Bow",
           "quality": "UNCOMMON"
         },
         {
@@ -1403,7 +1403,7 @@
       "guild": null,
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798106288000,
+      "last_login": 1798445751000,
       "spec": {
         "active": "Enhancement",
         "trees": [
@@ -1458,8 +1458,8 @@
         },
         {
           "slot": "Chest",
-          "id": 2985,
-          "name": "Inscribed Leather Breastplate",
+          "id": 15018,
+          "name": "Lupine Vest of the Falcon",
           "quality": "UNCOMMON"
         },
         {
