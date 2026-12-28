@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-28T11:44:33.179Z",
+  "updated_at": "2026-12-28T22:36:21.320Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -539,7 +539,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798413910000,
+      "last_login": 1798491796000,
       "spec": {
         "active": "Feral Combat",
         "trees": [
@@ -934,7 +934,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798443718000,
+      "last_login": 1798490337000,
       "spec": {
         "active": "Retribution",
         "trees": [
@@ -1069,7 +1069,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798443721000,
+      "last_login": 1798489953000,
       "spec": {
         "active": "Arcane",
         "trees": [
@@ -1250,7 +1250,7 @@
       "guild": null,
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798445749000,
+      "last_login": 1798488996000,
       "spec": {
         "active": "Protection",
         "trees": [
@@ -1264,7 +1264,7 @@
         {
           "name": "Mining",
           "kind": "primary",
-          "skill": 103,
+          "skill": 104,
           "max": 150,
           "tier": "Mining"
         },
@@ -1317,8 +1317,8 @@
         },
         {
           "slot": "Waist",
-          "id": 271201,
-          "name": "Atrophic Girdle",
+          "id": 273846,
+          "name": "Twilight Lord Girdle",
           "quality": "RARE"
         },
         {
@@ -1341,20 +1341,26 @@
         },
         {
           "slot": "Hands",
-          "id": 3485,
-          "name": "Green Iron Gauntlets",
-          "quality": "UNCOMMON"
+          "id": 6906,
+          "name": "Algae Fists",
+          "quality": "RARE"
         },
         {
           "slot": "Ring 1",
-          "id": 279867,
-          "name": "Slain Baron's Signet",
-          "quality": "UNCOMMON"
+          "id": 273839,
+          "name": "Spiked Shell Band",
+          "quality": "RARE"
         },
         {
           "slot": "Ring 2",
           "id": 6414,
           "name": "Seal of Sylvanas",
+          "quality": "RARE"
+        },
+        {
+          "slot": "Trinket 1",
+          "id": 273840,
+          "name": "Cursed Murloc Eye",
           "quality": "RARE"
         },
         {
@@ -1377,9 +1383,9 @@
         },
         {
           "slot": "Ranged",
-          "id": 217315,
-          "name": "Precision Bow",
-          "quality": "UNCOMMON"
+          "id": 273843,
+          "name": "Fallenroot Longbow",
+          "quality": "RARE"
         },
         {
           "slot": "Ammo",
@@ -1394,7 +1400,7 @@
       "name": "Kynd Stormhide",
       "slug": "kynd-stormhide",
       "ok": true,
-      "level": 28,
+      "level": 29,
       "race": "Tauren",
       "class": "Shaman",
       "faction": "Horde",
@@ -1403,7 +1409,7 @@
       "guild": null,
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798445751000,
+      "last_login": 1798485499000,
       "spec": {
         "active": "Enhancement",
         "trees": [
@@ -1458,9 +1464,9 @@
         },
         {
           "slot": "Chest",
-          "id": 15018,
-          "name": "Lupine Vest of the Falcon",
-          "quality": "UNCOMMON"
+          "id": 270043,
+          "name": "Dreamer's Chestguard",
+          "quality": "RARE"
         },
         {
           "slot": "Waist",
@@ -1482,9 +1488,9 @@
         },
         {
           "slot": "Wrist",
-          "id": 9829,
-          "name": "Scaled Leather Bracers of the Boar",
-          "quality": "UNCOMMON"
+          "id": 6902,
+          "name": "Bands of Serra'kis",
+          "quality": "RARE"
         },
         {
           "slot": "Hands",
