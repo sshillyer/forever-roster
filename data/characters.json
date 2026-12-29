@@ -1,12 +1,12 @@
 {
   "region": "us",
-  "updated_at": "2026-12-29T07:18:34.779Z",
+  "updated_at": "2026-12-29T17:21:43.809Z",
   "characters": [
     {
       "name": "Rotten Hell",
       "slug": "rotten-hell",
       "ok": true,
-      "level": 47,
+      "level": 48,
       "race": "Undead",
       "class": "Warlock",
       "faction": "Horde",
@@ -15,13 +15,13 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798359954000,
+      "last_login": 1798555425000,
       "spec": {
         "active": "Demonology",
         "trees": [
           {
             "name": "Affliction",
-            "points": 12
+            "points": 13
           },
           {
             "name": "Demonology",
@@ -33,8 +33,8 @@
         {
           "name": "Tailoring",
           "kind": "primary",
-          "skill": 205,
-          "max": 225,
+          "skill": 228,
+          "max": 300,
           "tier": "Tailoring"
         },
         {
@@ -117,8 +117,8 @@
         },
         {
           "slot": "Hands",
-          "id": 270086,
-          "name": "Oversized Ogre's Mittens",
+          "id": 10018,
+          "name": "Red Mageweave Gloves",
           "quality": "UNCOMMON"
         },
         {
@@ -135,8 +135,8 @@
         },
         {
           "slot": "Trinket 1",
-          "id": 276895,
-          "name": "Transformative Cocoon",
+          "id": 270226,
+          "name": "Golden Banana",
           "quality": "UNCOMMON"
         },
         {
@@ -147,20 +147,26 @@
         },
         {
           "slot": "Back",
-          "id": 9877,
-          "name": "Sorcerer Cloak of the Sorcerer",
+          "id": 8215,
+          "name": "Wild Leather Cloak of the Sorcerer",
           "quality": "UNCOMMON"
         },
         {
           "slot": "Main Hand",
-          "id": 18082,
-          "name": "Zum'rah's Vexing Cane",
+          "id": 274647,
+          "name": "Farraki Kris",
           "quality": "RARE"
         },
         {
+          "slot": "Off Hand",
+          "id": 15918,
+          "name": "Conjurer's Sphere of the Elder",
+          "quality": "UNCOMMON"
+        },
+        {
           "slot": "Ranged",
-          "id": 5214,
-          "name": "Wand of Eventide",
+          "id": 15279,
+          "name": "Ivory Wand of the Elder",
           "quality": "UNCOMMON"
         }
       ],
@@ -170,7 +176,7 @@
       "name": "Bone Mender",
       "slug": "bone-mender",
       "ok": true,
-      "level": 46,
+      "level": 47,
       "race": "Undead",
       "class": "Priest",
       "faction": "Horde",
@@ -179,7 +185,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798359950000,
+      "last_login": 1798555422000,
       "spec": {
         "active": "Shadow Magic",
         "trees": [
@@ -189,7 +195,7 @@
           },
           {
             "name": "Holy",
-            "points": 1
+            "points": 2
           },
           {
             "name": "Shadow Magic",
@@ -208,7 +214,7 @@
         {
           "name": "Herbalism",
           "kind": "primary",
-          "skill": 218,
+          "skill": 226,
           "max": 300,
           "tier": "Herbalism"
         },
@@ -285,8 +291,8 @@
         },
         {
           "slot": "Wrist",
-          "id": 279860,
-          "name": "Convert's Bindings",
+          "id": 11469,
+          "name": "Bloodband Bracers",
           "quality": "UNCOMMON"
         },
         {
@@ -309,8 +315,8 @@
         },
         {
           "slot": "Trinket 1",
-          "id": 276895,
-          "name": "Transformative Cocoon",
+          "id": 270226,
+          "name": "Golden Banana",
           "quality": "UNCOMMON"
         },
         {
@@ -321,8 +327,8 @@
         },
         {
           "slot": "Back",
-          "id": 15468,
-          "name": "Windsong Drape",
+          "id": 7524,
+          "name": "Gossamer Cape of the Elder",
           "quality": "UNCOMMON"
         },
         {
@@ -353,7 +359,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798517776000,
+      "last_login": 1798534887000,
       "spec": {
         "active": "Survival",
         "trees": [
@@ -375,7 +381,7 @@
         {
           "name": "Leatherworking",
           "kind": "primary",
-          "skill": 260,
+          "skill": 261,
           "max": 300,
           "tier": "Leatherworking"
         },
@@ -1421,7 +1427,7 @@
       "guild": null,
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798519248000,
+      "last_login": 1798533397000,
       "spec": {
         "active": "Enhancement",
         "trees": [
