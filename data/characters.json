@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-29T17:21:43.809Z",
+  "updated_at": "2026-12-29T23:44:41.816Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -15,7 +15,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798555425000,
+      "last_login": 1798580060000,
       "spec": {
         "active": "Demonology",
         "trees": [
@@ -176,7 +176,7 @@
       "name": "Bone Mender",
       "slug": "bone-mender",
       "ok": true,
-      "level": 47,
+      "level": 48,
       "race": "Undead",
       "class": "Priest",
       "faction": "Horde",
@@ -185,7 +185,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798555422000,
+      "last_login": 1798580066000,
       "spec": {
         "active": "Shadow Magic",
         "trees": [
@@ -195,7 +195,7 @@
           },
           {
             "name": "Holy",
-            "points": 2
+            "points": 3
           },
           {
             "name": "Shadow Magic",
