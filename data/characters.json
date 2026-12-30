@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-30T06:42:39.036Z",
+  "updated_at": "2026-12-30T17:06:06.223Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -15,7 +15,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798596109000,
+      "last_login": 1798622154000,
       "spec": {
         "active": "Demonology",
         "trees": [
@@ -176,7 +176,7 @@
       "name": "Bone Mender",
       "slug": "bone-mender",
       "ok": true,
-      "level": 48,
+      "level": 49,
       "race": "Undead",
       "class": "Priest",
       "faction": "Horde",
@@ -185,13 +185,13 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798596104000,
+      "last_login": 1798622158000,
       "spec": {
         "active": "Shadow Magic",
         "trees": [
           {
             "name": "Discipline",
-            "points": 8
+            "points": 9
           },
           {
             "name": "Holy",
@@ -214,7 +214,7 @@
         {
           "name": "Herbalism",
           "kind": "primary",
-          "skill": 227,
+          "skill": 231,
           "max": 300,
           "tier": "Herbalism"
         },
