@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-30T17:06:06.223Z",
+  "updated_at": "2026-12-30T23:42:57.650Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -545,7 +545,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798502697000,
+      "last_login": 1798664998000,
       "spec": {
         "active": "Feral Combat",
         "trees": [
