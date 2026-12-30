@@ -1,12 +1,12 @@
 {
   "region": "us",
-  "updated_at": "2026-12-29T23:44:41.816Z",
+  "updated_at": "2026-12-30T06:42:39.036Z",
   "characters": [
     {
       "name": "Rotten Hell",
       "slug": "rotten-hell",
       "ok": true,
-      "level": 48,
+      "level": 49,
       "race": "Undead",
       "class": "Warlock",
       "faction": "Horde",
@@ -15,13 +15,13 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798580060000,
+      "last_login": 1798596109000,
       "spec": {
         "active": "Demonology",
         "trees": [
           {
             "name": "Affliction",
-            "points": 13
+            "points": 14
           },
           {
             "name": "Demonology",
@@ -87,8 +87,8 @@
         },
         {
           "slot": "Chest",
-          "id": 7058,
-          "name": "Crimson Silk Vest",
+          "id": 20642,
+          "name": "Antiquated Nobleman's Tunic",
           "quality": "UNCOMMON"
         },
         {
@@ -99,8 +99,8 @@
         },
         {
           "slot": "Legs",
-          "id": 7062,
-          "name": "Crimson Silk Pantaloons",
+          "id": 9942,
+          "name": "Abjurer's Pants of the Elder",
           "quality": "UNCOMMON"
         },
         {
@@ -159,8 +159,8 @@
         },
         {
           "slot": "Off Hand",
-          "id": 15918,
-          "name": "Conjurer's Sphere of the Elder",
+          "id": 9944,
+          "name": "Abjurer's Crystal of the Elder",
           "quality": "UNCOMMON"
         },
         {
@@ -185,7 +185,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798580066000,
+      "last_login": 1798596104000,
       "spec": {
         "active": "Shadow Magic",
         "trees": [
@@ -214,7 +214,7 @@
         {
           "name": "Herbalism",
           "kind": "primary",
-          "skill": 226,
+          "skill": 227,
           "max": 300,
           "tier": "Herbalism"
         },
@@ -267,9 +267,9 @@
         },
         {
           "slot": "Chest",
-          "id": 6682,
-          "name": "Death Speaker Robes",
-          "quality": "RARE"
+          "id": 20642,
+          "name": "Antiquated Nobleman's Tunic",
+          "quality": "UNCOMMON"
         },
         {
           "slot": "Waist",
@@ -339,8 +339,8 @@
         },
         {
           "slot": "Ranged",
-          "id": 5215,
-          "name": "Ember Wand of the Prophet",
+          "id": 15280,
+          "name": "Wizard's Hand of the Sorcerer",
           "quality": "UNCOMMON"
         }
       ],
@@ -359,7 +359,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798534887000,
+      "last_login": 1798610768000,
       "spec": {
         "active": "Survival",
         "trees": [
@@ -1427,7 +1427,7 @@
       "guild": null,
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798533397000,
+      "last_login": 1798612328000,
       "spec": {
         "active": "Enhancement",
         "trees": [
