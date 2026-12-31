@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-31T06:39:05.220Z",
+  "updated_at": "2026-12-31T17:17:42.761Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -15,7 +15,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798683535000,
+      "last_login": 1798714601000,
       "spec": {
         "active": "Demonology",
         "trees": [
@@ -185,7 +185,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798683533000,
+      "last_login": 1798714595000,
       "spec": {
         "active": "Shadow Magic",
         "trees": [
@@ -359,21 +359,21 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798610768000,
+      "last_login": 1798711046000,
       "spec": {
-        "active": "Survival",
+        "active": "Marksmanship",
         "trees": [
           {
             "name": "Beast Mastery",
-            "points": 16
+            "points": 5
           },
           {
             "name": "Marksmanship",
-            "points": 10
+            "points": 41
           },
           {
             "name": "Survival",
-            "points": 25
+            "points": 5
           }
         ]
       },
@@ -381,7 +381,7 @@
         {
           "name": "Leatherworking",
           "kind": "primary",
-          "skill": 261,
+          "skill": 262,
           "max": 300,
           "tier": "Leatherworking"
         },
@@ -409,7 +409,7 @@
         {
           "name": "First Aid",
           "kind": "secondary",
-          "skill": 290,
+          "skill": 294,
           "max": 300,
           "tier": "First Aid"
         }
@@ -417,15 +417,15 @@
       "equipment": [
         {
           "slot": "Head",
-          "id": 18421,
-          "name": "Backwood Helm",
-          "quality": "RARE"
+          "id": 252605,
+          "name": "Black Dragonscale Helm",
+          "quality": "EPIC"
         },
         {
           "slot": "Neck",
-          "id": 279859,
-          "name": "Indoctrinated Choker",
-          "quality": "UNCOMMON"
+          "id": 15411,
+          "name": "Mark of Fordring",
+          "quality": "RARE"
         },
         {
           "slot": "Shoulders",
@@ -447,9 +447,9 @@
         },
         {
           "slot": "Waist",
-          "id": 16680,
-          "name": "Beaststalker's Belt",
-          "quality": "RARE"
+          "id": 272397,
+          "name": "Ranger's Belt",
+          "quality": "EPIC"
         },
         {
           "slot": "Legs",
@@ -459,8 +459,8 @@
         },
         {
           "slot": "Feet",
-          "id": 10846,
-          "name": "Bloodshot Greaves",
+          "id": 280017,
+          "name": "Octoclaw Chain Boots",
           "quality": "RARE"
         },
         {
@@ -495,26 +495,20 @@
         },
         {
           "slot": "Trinket 2",
-          "id": 19991,
-          "name": "Devilsaur Eye",
+          "id": 22321,
+          "name": "Heart of Wyrmthalak",
           "quality": "RARE"
         },
         {
           "slot": "Back",
-          "id": 11626,
-          "name": "Blackveil Cape",
+          "id": 13340,
+          "name": "Cape of the Black Baron",
           "quality": "RARE"
         },
         {
           "slot": "Main Hand",
-          "id": 280029,
-          "name": "Cinderedge Crescent",
-          "quality": "RARE"
-        },
-        {
-          "slot": "Off Hand",
-          "id": 18737,
-          "name": "Bone Slicing Hatchet",
+          "id": 279910,
+          "name": "Beastslayer's Trident",
           "quality": "RARE"
         },
         {
@@ -545,7 +539,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798664998000,
+      "last_login": 1798711265000,
       "spec": {
         "active": "Feral Combat",
         "trees": [
