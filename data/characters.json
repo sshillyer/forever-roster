@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2027-01-01T07:06:43.107Z",
+  "updated_at": "2027-01-01T23:48:08.058Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -15,7 +15,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798777032000,
+      "last_login": 1798837382000,
       "spec": {
         "active": "Demonology",
         "trees": [
@@ -185,7 +185,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798777035000,
+      "last_login": 1798837384000,
       "spec": {
         "active": "Shadow Magic",
         "trees": [
@@ -214,7 +214,7 @@
         {
           "name": "Herbalism",
           "kind": "primary",
-          "skill": 238,
+          "skill": 239,
           "max": 300,
           "tier": "Herbalism"
         },
@@ -359,7 +359,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798767501000,
+      "last_login": 1798846335000,
       "spec": {
         "active": "Marksmanship",
         "trees": [
@@ -381,7 +381,7 @@
         {
           "name": "Leatherworking",
           "kind": "primary",
-          "skill": 262,
+          "skill": 263,
           "max": 300,
           "tier": "Leatherworking"
         },
@@ -429,8 +429,8 @@
         },
         {
           "slot": "Shoulders",
-          "id": 18742,
-          "name": "Stratholme Militia Shoulderguard",
+          "id": 18686,
+          "name": "Bone Golem Shoulders",
           "quality": "RARE"
         },
         {
@@ -519,8 +519,8 @@
         },
         {
           "slot": "Ammo",
-          "id": 3033,
-          "name": "Solid Shot",
+          "id": 11284,
+          "name": "Accurate Slugs",
           "quality": "COMMON"
         }
       ],
