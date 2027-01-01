@@ -1,6 +1,6 @@
 {
   "region": "us",
-  "updated_at": "2026-12-31T23:41:05.569Z",
+  "updated_at": "2027-01-01T07:06:43.107Z",
   "characters": [
     {
       "name": "Rotten Hell",
@@ -15,7 +15,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798747243000,
+      "last_login": 1798777032000,
       "spec": {
         "active": "Demonology",
         "trees": [
@@ -176,7 +176,7 @@
       "name": "Bone Mender",
       "slug": "bone-mender",
       "ok": true,
-      "level": 49,
+      "level": 50,
       "race": "Undead",
       "class": "Priest",
       "faction": "Horde",
@@ -185,13 +185,13 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798747247000,
+      "last_login": 1798777035000,
       "spec": {
         "active": "Shadow Magic",
         "trees": [
           {
             "name": "Discipline",
-            "points": 9
+            "points": 10
           },
           {
             "name": "Holy",
@@ -214,7 +214,7 @@
         {
           "name": "Herbalism",
           "kind": "primary",
-          "skill": 235,
+          "skill": 238,
           "max": 300,
           "tier": "Herbalism"
         },
@@ -359,7 +359,7 @@
       "guild": "Eternal Demise",
       "ilvl": null,
       "ilvl_avg": null,
-      "last_login": 1798755600000,
+      "last_login": 1798767501000,
       "spec": {
         "active": "Marksmanship",
         "trees": [
@@ -489,9 +489,9 @@
         },
         {
           "slot": "Trinket 1",
-          "id": 12846,
-          "name": "Argent Dawn Commission",
-          "quality": "COMMON"
+          "id": 18473,
+          "name": "Royal Seal of Eldre'Thalas",
+          "quality": "RARE"
         },
         {
           "slot": "Trinket 2",
@@ -507,14 +507,8 @@
         },
         {
           "slot": "Main Hand",
-          "id": 280029,
-          "name": "Cinderedge Crescent",
-          "quality": "RARE"
-        },
-        {
-          "slot": "Off Hand",
-          "id": 18737,
-          "name": "Bone Slicing Hatchet",
+          "id": 279910,
+          "name": "Beastslayer's Trident",
           "quality": "RARE"
         },
         {
